@@ -1,14 +1,16 @@
 {
  "broken": {
-  "MetLife": "HTTP 404"
+  "Beacon Software": "HTTP 404",
+  "Maximor AI": "HTTP 404",
+  "Veeda AI": "HTTP 404"
  },
- "last_run": "2026-11-28T11:08:01Z",
+ "last_run": "2026-11-28T14:07:20Z",
  "last_run_stats": {
-  "failed": 1,
-  "matching": 46,
+  "failed": 3,
+  "matching": 37,
   "new": 0,
-  "postings": 24681,
-  "sites": 82
+  "postings": 25115,
+  "sites": 219
  },
  "recommended": {
   "amazon:10435673": "2026-08-31",
@@ -7537,7 +7539,7 @@
   },
   "workday:gi:/job/US--NY--New-York---322-Eighth-Avenue/Strategic-Communications---Engagement-Intern_6817": {
    "f": "2026-11-26",
-   "l": "2026-11-27"
+   "l": "2026-11-28"
   },
   "workday:gilead:/job/United-States---California---Foster-City/Intern---CFO---Corporate-Development--Transactions-Team-_R0054674": {
    "f": "2026-09-08",
@@ -8953,11 +8955,11 @@
   },
   "workday:myhrhome:/job/Irving-TX/Intern_R2609-52605": {
    "f": "2026-09-30",
-   "l": "2026-11-27"
+   "l": "2026-11-28"
   },
   "workday:myhrhome:/job/Irving-TX/SOX-Accounting-Intern_R2611-53285": {
    "f": "2026-11-23",
-   "l": "2026-11-27"
+   "l": "2026-11-28"
   },
   "workday:myhrhome:/job/New-York-NY/Intern---Capital-Markets_R2610-53021": {
    "f": "2026-10-29",
