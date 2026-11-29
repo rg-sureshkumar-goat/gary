@@ -1,12 +1,12 @@
 {
  "broken": {},
- "last_run": "2026-11-29T11:48:50Z",
+ "last_run": "2026-11-29T13:18:02Z",
  "last_run_stats": {
   "failed": 0,
-  "matching": 36,
+  "matching": 0,
   "new": 0,
-  "postings": 16731,
-  "sites": 212
+  "postings": 28,
+  "sites": 1
  },
  "recommended": {
   "amazon:10435673": "2026-08-31",
