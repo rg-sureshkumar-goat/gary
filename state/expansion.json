@@ -11692,7 +11692,7 @@
       "ats": "workday"
     },
     "SCM": {
-      "last": "2026-10-29",
+      "last": "2026-11-29",
       "result": "none"
     },
     "HPS Investment Partners": {
@@ -11721,7 +11721,7 @@
       "ats": "workday"
     },
     "DivcoWest": {
-      "last": "2026-10-29",
+      "last": "2026-11-29",
       "result": "none"
     },
     "OLIX": {
@@ -11730,7 +11730,7 @@
       "ats": "ashby"
     },
     "OneEthos": {
-      "last": "2026-10-29",
+      "last": "2026-11-29",
       "result": "none"
     },
     "Path Robotics": {
@@ -12448,5 +12448,5 @@
       "ats": "workday"
     }
   },
-  "last_run": "2026-11-28"
+  "last_run": "2026-11-29"
 }
