@@ -1,15 +1,14 @@
 {
  "broken": {
-  "Mach Industries": "HTTP 404",
-  "Marmon Holdings": "HTTP 403"
+  "MetLife": "HTTP 404"
  },
- "last_run": "2026-11-30T12:16:12Z",
+ "last_run": "2026-11-30T15:55:39Z",
  "last_run_stats": {
-  "failed": 2,
-  "matching": 70,
-  "new": 0,
-  "postings": 21234,
-  "sites": 209
+  "failed": 1,
+  "matching": 42,
+  "new": 1,
+  "postings": 24437,
+  "sites": 82
  },
  "recommended": {
   "amazon:10435673": "2026-08-31",
@@ -836,6 +835,7 @@
   "workday:citi:/job/NC-CHARLOTTE-BALLANTYNE/Functions---Finance--Summer-Associate--Charlotte---USA--2027_261008040",
   "workday:citi:/job/New-York-New-York-United-States/Banking---Corporate-Banking--Summer-Analyst--New-York-City---US--2027_261007501",
   "workday:citi:/job/New-York-New-York-United-States/Banking---Corporate-Banking--Sustainability-and-Corporate-Transitions--Summer-Analyst--New-York-City---US--2027_261008698",
+  "workday:citi:/job/New-York-New-York-United-States/Banking---Investment-Banking--Latin-America-Group-Summer-Associate--New-York--North-America---2027-_26998807",
   "workday:citi:/job/New-York-New-York-United-States/Functions---Finance--Summer-Associate--New-York---USA--2027_26997257",
   "workday:citi:/job/San-Francisco-California-United-States/Banking---Commercial-Banking--Summer-Analyst--San-Francisco---US--2027_25926683",
   "workday:citi:/job/San-Francisco-California-United-States/Banking---Corporate-Banking--Summer-Analyst--San-Francisco---US--2027_25926646",
@@ -6579,6 +6579,10 @@
   "workday:citi:/job/New-York-New-York-United-States/Banking---Corporate-Banking--Sustainability-and-Corporate-Transitions--Summer-Analyst--New-York-City---US--2027_261008698": {
    "f": "2026-11-09",
    "l": "2026-11-23"
+  },
+  "workday:citi:/job/New-York-New-York-United-States/Banking---Investment-Banking--Latin-America-Group-Summer-Associate--New-York--North-America---2027-_26998807": {
+   "f": "2026-11-30",
+   "l": "2026-11-30"
   },
   "workday:citi:/job/New-York-New-York-United-States/Functions---Finance--Summer-Associate--New-York---USA--2027_26997257": {
    "f": "2026-09-29",
