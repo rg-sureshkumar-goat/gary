@@ -1,21 +1,14 @@
 {
  "broken": {
-  "Applied Materials": "HTTP 429",
-  "Avnet": "HTTP 429",
-  "Becton Dickinson": "HTTP 429",
-  "Dow Chemical Company": "HTTP 429",
-  "Endeavor Health": "HTTP 429",
-  "FOX": "HTTP 429",
-  "Great American Insurance Company": "HTTP 429",
-  "Tencent": "HTTP 429"
+  "MetLife": "HTTP 404"
  },
- "last_run": "2026-12-01T03:44:32Z",
+ "last_run": "2026-12-01T06:18:47Z",
  "last_run_stats": {
-  "failed": 8,
-  "matching": 34,
-  "new": 2,
-  "postings": 15133,
-  "sites": 212
+  "failed": 1,
+  "matching": 58,
+  "new": 1,
+  "postings": 24521,
+  "sites": 82
  },
  "recommended": {
   "amazon:10435673": "2026-08-31",
@@ -881,6 +874,7 @@
   "workday:citi:/job/New-York-New-York-United-States/Functions---Finance--Summer-Associate--New-York---USA--2027_26997257",
   "workday:citi:/job/San-Francisco-California-United-States/Banking---Commercial-Banking--Summer-Analyst--San-Francisco---US--2027_25926683",
   "workday:citi:/job/San-Francisco-California-United-States/Banking---Corporate-Banking--Summer-Analyst--San-Francisco---US--2027_25926646",
+  "workday:citi:/job/San-Francisco-California-United-States/Banking---Investment-Banking--Summer-Associate--San-Francisco-Technology--North-America---2027-_26998322",
   "workday:citi:/job/Tampa-Florida-United-States/Functions---Finance--Summer-Associate--Tampa---USA--2027_26997272",
   "workday:clarios:/job/United-States-Florida-Tampa/Finance-Intern---Tampa--FL--Summer-2027-_WD50756-1",
   "workday:clarios:/job/United-States-North-Carolina-Kernersville/Finance-Intern---Winston-Salem--NC--Summer-2027-_WD50755",
@@ -6706,6 +6700,10 @@
   "workday:citi:/job/San-Francisco-California-United-States/Banking---Corporate-Banking--Summer-Analyst--San-Francisco---US--2027_25926646": {
    "f": "2026-09-10",
    "l": "2026-09-28"
+  },
+  "workday:citi:/job/San-Francisco-California-United-States/Banking---Investment-Banking--Summer-Associate--San-Francisco-Technology--North-America---2027-_26998322": {
+   "f": "2026-12-01",
+   "l": "2026-12-01"
   },
   "workday:citi:/job/Tampa-Florida-United-States/Functions---Finance--Summer-Associate--Tampa---USA--2027_26997272": {
    "f": "2026-09-30",
