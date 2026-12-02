@@ -1,17 +1,56 @@
 {
  "broken": {
-  "Atlas Energy Solutions": "HTTP 404",
-  "Greenheck Group": "HTTP 422",
-  "Nio": "HTTP 422",
-  "Secureframe": "HTTP 404"
+  "AIG": "HTTP 429",
+  "Accenture": "HTTP 429",
+  "Adobe": "HTTP 429",
+  "Allstate": "HTTP 429",
+  "Amgen": "HTTP 429",
+  "Apollo Global Management": "HTTP 429",
+  "Bain Capital": "HTTP 429",
+  "Baker Tilly": "HTTP 429",
+  "Bank of America": "HTTP 429",
+  "Boeing": "HTTP 429",
+  "Bristol Myers Squibb": "HTTP 429",
+  "Cigna": "HTTP 429",
+  "Citigroup": "HTTP 429",
+  "Comcast": "HTTP 429",
+  "ConocoPhillips": "HTTP 429",
+  "Discover": "HTTP 429",
+  "EY (US)": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
+  "Guggenheim Partners": "HTTP 429",
+  "Harris Williams": "HTTP 429",
+  "Houlihan Lokey": "HTTP 429",
+  "Huron Consulting": "HTTP 429",
+  "Intel": "HTTP 429",
+  "Marsh McLennan (Oliver Wyman, Mercer)": "HTTP 429",
+  "Mastercard": "HTTP 429",
+  "Merck": "HTTP 429",
+  "MetLife": "HTTP 404",
+  "Moelis & Company": "HTTP 429",
+  "NVIDIA": "HTTP 429",
+  "Nasdaq": "HTTP 429",
+  "Nationwide": "HTTP 429",
+  "Nike": "HTTP 429",
+  "PJT Partners": "HTTP 429",
+  "Pfizer": "HTTP 429",
+  "Prudential Financial": "HTTP 429",
+  "PwC (campus)": "HTTP 429",
+  "PwC (experienced)": "HTTP 429",
+  "Raymond James": "HTTP 429",
+  "S&P Global": "HTTP 429",
+  "Salesforce": "HTTP 429",
+  "T. Rowe Price": "HTTP 429",
+  "Target": "HTTP 429",
+  "Unilever": "HTTP 429",
+  "Visa": "HTTP 429"
  },
- "last_run": "2026-12-01T20:55:13Z",
+ "last_run": "2026-12-02T03:14:09Z",
  "last_run_stats": {
-  "failed": 4,
-  "matching": 45,
-  "new": 5,
-  "postings": 32014,
-  "sites": 202
+  "failed": 43,
+  "matching": 35,
+  "new": 6,
+  "postings": 12777,
+  "sites": 82
  },
  "recommended": {
   "amazon:10435673": "2026-08-31",
@@ -253,7 +292,8 @@
   "GitHub personal access token|2026-11-23|overdue-2026-11-28",
   "GitHub personal access token|2026-11-23|overdue-2026-11-29",
   "GitHub personal access token|2026-11-23|overdue-2026-11-30",
-  "GitHub personal access token|2026-11-23|overdue-2026-12-01"
+  "GitHub personal access token|2026-11-23|overdue-2026-12-01",
+  "GitHub personal access token|2026-11-23|overdue-2026-12-02"
  ],
  "reported": [
   "amazon:10435673",
@@ -398,6 +438,10 @@
   "greenhouse:robinhood:8198153",
   "greenhouse:robinhood:8198187",
   "greenhouse:robinhood:8357464",
+  "greenhouse:robinhood:8417835",
+  "greenhouse:robinhood:8417892",
+  "greenhouse:robinhood:8421830",
+  "greenhouse:robinhood:8430220",
   "greenhouse:rothesaygraduates:8760590002",
   "greenhouse:schonfeld:8171705",
   "greenhouse:schonfeld:8172064",
@@ -455,6 +499,7 @@
   "html:Deloitte (US):https://apply.deloitte.com/en_US/careers/JobDetail/Consultative-Offerings-Investment-Banking-Summer-Associate-Corporate-Finance/364093",
   "html:Deloitte (US):https://apply.deloitte.com/en_US/careers/JobDetail/Consultative-Offerings-Summer-Scholar-M-A-Business-Analytics/360654",
   "html:Deloitte (US):https://apply.deloitte.com/en_US/careers/JobDetail/Internal-Services-Co-Op-Intern-Finance-Strategy-Transformation-Winter-2027/364303",
+  "html:Deloitte (US):https://apply.deloitte.com/en_US/careers/JobDetail/Internal-Services-Intern-Internal-Strategy-Summer-2027/376897",
   "html:Deloitte (US):https://apply.deloitte.com/en_US/careers/JobDetail/Internal-Services-Summer-Associate-Internal-Strategy-Summer-2027/367722",
   "html:Deloitte (US):https://apply.deloitte.com/en_US/careers/JobDetail/Tax-Tax-Intern-Accounting-Summer-2027/360517",
   "html:Deloitte (US):https://apply.deloitte.com/en_US/careers/JobDetail/Tax-Tax-Intern-Accounting-Summer-2027/364861",
@@ -500,6 +545,7 @@
   "oracle:jpmc:210805837",
   "oracle:jpmc:210807923",
   "oracle:jpmc:210811409",
+  "oracle:jpmc:210812896",
   "smartrecruiters:AECOM2:744000161538923",
   "smartrecruiters:AECOM2:744000161539208",
   "smartrecruiters:AECOM2:744000161539368",
@@ -4299,7 +4345,7 @@
   },
   "ashby:ramp:b87e898f-8d8b-447d-b3d5-9073ccf7d109": {
    "f": "2026-11-13",
-   "l": "2026-12-01"
+   "l": "2026-12-02"
   },
   "ashby:riveron:1b0521bf-047a-4406-9e95-a117033c9c69": {
    "f": "2026-08-25",
@@ -4407,7 +4453,7 @@
   },
   "greenhouse:charlesriverassociates:8120300": {
    "f": "2026-08-28",
-   "l": "2026-12-01"
+   "l": "2026-12-02"
   },
   "greenhouse:charlesriverassociates:8120616": {
    "f": "2026-08-28",
@@ -4415,11 +4461,11 @@
   },
   "greenhouse:charlesriverassociates:8128811": {
    "f": "2026-08-28",
-   "l": "2026-12-01"
+   "l": "2026-12-02"
   },
   "greenhouse:charlesriverassociates:8160288": {
    "f": "2026-08-28",
-   "l": "2026-12-01"
+   "l": "2026-12-02"
   },
   "greenhouse:charlesriverassociates:8263475": {
    "f": "2026-10-08",
@@ -4443,11 +4489,11 @@
   },
   "greenhouse:coinbase:8173991": {
    "f": "2026-09-08",
-   "l": "2026-12-01"
+   "l": "2026-12-02"
   },
   "greenhouse:coinbase:8175366": {
    "f": "2026-09-08",
-   "l": "2026-12-01"
+   "l": "2026-12-02"
   },
   "greenhouse:coinbase:8175435": {
    "f": "2026-09-08",
@@ -4463,7 +4509,7 @@
   },
   "greenhouse:coinbase:8376084": {
    "f": "2026-11-10",
-   "l": "2026-12-01"
+   "l": "2026-12-02"
   },
   "greenhouse:drivewealth:8038087003": {
    "f": "2026-10-20",
@@ -4683,11 +4729,11 @@
   },
   "greenhouse:lincolninternational:8106841": {
    "f": "2026-08-25",
-   "l": "2026-12-01"
+   "l": "2026-12-02"
   },
   "greenhouse:lincolninternational:8348465": {
    "f": "2026-11-03",
-   "l": "2026-12-01"
+   "l": "2026-12-02"
   },
   "greenhouse:lucidmotors:5185317007": {
    "f": "2026-08-25",
@@ -4731,11 +4777,11 @@
   },
   "greenhouse:point72:8811167002": {
    "f": "2026-09-18",
-   "l": "2026-12-01"
+   "l": "2026-12-02"
   },
   "greenhouse:point72:8876354002": {
    "f": "2026-10-19",
-   "l": "2026-12-01"
+   "l": "2026-12-02"
   },
   "greenhouse:relaypro:8093012": {
    "f": "2026-08-25",
@@ -4775,7 +4821,23 @@
   },
   "greenhouse:robinhood:8357464": {
    "f": "2026-11-13",
-   "l": "2026-12-01"
+   "l": "2026-12-02"
+  },
+  "greenhouse:robinhood:8417835": {
+   "f": "2026-12-01",
+   "l": "2026-12-02"
+  },
+  "greenhouse:robinhood:8417892": {
+   "f": "2026-12-01",
+   "l": "2026-12-02"
+  },
+  "greenhouse:robinhood:8421830": {
+   "f": "2026-12-01",
+   "l": "2026-12-02"
+  },
+  "greenhouse:robinhood:8430220": {
+   "f": "2026-12-01",
+   "l": "2026-12-02"
   },
   "greenhouse:rothesaygraduates:8760590002": {
    "f": "2026-08-28",
@@ -4887,39 +4949,39 @@
   },
   "greenhouse:williamblair:5279333007": {
    "f": "2026-11-30",
-   "l": "2026-12-01"
+   "l": "2026-12-02"
   },
   "greenhouse:williamblair:5279425007": {
    "f": "2026-11-30",
-   "l": "2026-12-01"
+   "l": "2026-12-02"
   },
   "greenhouse:williamblair:5279426007": {
    "f": "2026-11-30",
-   "l": "2026-12-01"
+   "l": "2026-12-02"
   },
   "greenhouse:williamblair:5279427007": {
    "f": "2026-11-30",
-   "l": "2026-12-01"
+   "l": "2026-12-02"
   },
   "greenhouse:williamblair:5279428007": {
    "f": "2026-11-30",
-   "l": "2026-12-01"
+   "l": "2026-12-02"
   },
   "greenhouse:williamblair:5280560007": {
    "f": "2026-11-30",
-   "l": "2026-12-01"
+   "l": "2026-12-02"
   },
   "greenhouse:williamblair:5280561007": {
    "f": "2026-11-30",
-   "l": "2026-12-01"
+   "l": "2026-12-02"
   },
   "greenhouse:williamblair:5280562007": {
    "f": "2026-11-30",
-   "l": "2026-12-01"
+   "l": "2026-12-02"
   },
   "greenhouse:williamblair:5280570007": {
    "f": "2026-11-30",
-   "l": "2026-12-01"
+   "l": "2026-12-02"
   },
   "html:Deloitte (US):https://apply.deloitte.com/en_US/careers/JobDetail/Audit-Assurance-Intern-Business-Process-Controls-Advisory-Summer-2027/361291": {
    "f": "2026-09-18",
@@ -4935,11 +4997,11 @@
   },
   "html:Deloitte (US):https://apply.deloitte.com/en_US/careers/JobDetail/Audit-Assurance-Intern-Financial-Statement-Audit-Japanese-Services-Group-Summer-2027/361864": {
    "f": "2026-09-25",
-   "l": "2026-12-01"
+   "l": "2026-12-02"
   },
   "html:Deloitte (US):https://apply.deloitte.com/en_US/careers/JobDetail/Audit-Assurance-Intern-Financial-Statement-Audit-Japanese-Services-Group-Winter-2028/368640": {
    "f": "2026-09-25",
-   "l": "2026-12-01"
+   "l": "2026-12-02"
   },
   "html:Deloitte (US):https://apply.deloitte.com/en_US/careers/JobDetail/Audit-Assurance-Intern-Financial-Statement-Audit-Summer-2027/360314": {
    "f": "2026-08-28",
@@ -4963,7 +5025,7 @@
   },
   "html:Deloitte (US):https://apply.deloitte.com/en_US/careers/JobDetail/Audit-Assurance-Intern-Technology-Controls-Advisory-Japanese-Services-Group-Summer-2027/374600": {
    "f": "2026-11-06",
-   "l": "2026-12-01"
+   "l": "2026-12-02"
   },
   "html:Deloitte (US):https://apply.deloitte.com/en_US/careers/JobDetail/Audit-Assurance-Intern-Technology-Controls-Advisory-Summer-2027/363235": {
    "f": "2026-08-28",
@@ -4991,7 +5053,7 @@
   },
   "html:Deloitte (US):https://apply.deloitte.com/en_US/careers/JobDetail/Consultative-Offerings-Investment-Banking-Summer-Analyst-Corporate-Finance/364072": {
    "f": "2026-10-13",
-   "l": "2026-12-01"
+   "l": "2026-12-02"
   },
   "html:Deloitte (US):https://apply.deloitte.com/en_US/careers/JobDetail/Consultative-Offerings-Investment-Banking-Summer-Associate-Corporate-Finance/364093": {
    "f": "2026-09-14",
@@ -5005,9 +5067,13 @@
    "f": "2026-09-11",
    "l": "2026-10-15"
   },
+  "html:Deloitte (US):https://apply.deloitte.com/en_US/careers/JobDetail/Internal-Services-Intern-Internal-Strategy-Summer-2027/376897": {
+   "f": "2026-12-02",
+   "l": "2026-12-02"
+  },
   "html:Deloitte (US):https://apply.deloitte.com/en_US/careers/JobDetail/Internal-Services-Summer-Associate-Internal-Strategy-Summer-2027/367722": {
    "f": "2026-09-21",
-   "l": "2026-12-01"
+   "l": "2026-12-02"
   },
   "html:Deloitte (US):https://apply.deloitte.com/en_US/careers/JobDetail/Tax-Tax-Intern-Accounting-Summer-2027/360517": {
    "f": "2026-08-25",
@@ -5179,11 +5245,15 @@
   },
   "oracle:jpmc:210807923": {
    "f": "2026-11-16",
-   "l": "2026-12-01"
+   "l": "2026-12-02"
   },
   "oracle:jpmc:210811409": {
    "f": "2026-11-24",
-   "l": "2026-12-01"
+   "l": "2026-12-02"
+  },
+  "oracle:jpmc:210812896": {
+   "f": "2026-12-01",
+   "l": "2026-12-02"
   },
   "smartrecruiters:AECOM2:744000161538923": {
    "f": "2026-11-13",
@@ -5571,7 +5641,7 @@
   },
   "smartrecruiters:rolandberger:744000149375035": {
    "f": "2026-09-14",
-   "l": "2026-12-01"
+   "l": "2026-12-02"
   },
   "workday:aah:/job/Charlotte-NC---4400-Golf-Acres-Dr/Finance-Intern_R271470": {
    "f": "2026-09-28",
