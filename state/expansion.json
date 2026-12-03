@@ -10997,7 +10997,7 @@
       "ats": "ashby"
     },
     "Riot Games": {
-      "last": "2026-11-02",
+      "last": "2026-12-03",
       "result": "none"
     },
     "Datacor": {
@@ -12532,7 +12532,36 @@
       "last": "2026-12-02",
       "result": "added",
       "ats": "workday"
+    },
+    "Mubit": {
+      "last": "2026-12-03",
+      "result": "added",
+      "ats": "ashby"
+    },
+    "Twin Labs": {
+      "last": "2026-12-03",
+      "result": "none"
+    },
+    "Sygaldry Technologies": {
+      "last": "2026-12-03",
+      "result": "added",
+      "ats": "ashby"
+    },
+    "Langan Engineering & Environmental Services": {
+      "last": "2026-12-03",
+      "result": "added",
+      "ats": "greenhouse"
+    },
+    "Diamond Foundry": {
+      "last": "2026-12-03",
+      "result": "added",
+      "ats": "lever"
+    },
+    "Renishaw": {
+      "last": "2026-12-03",
+      "result": "added",
+      "ats": "workday"
     }
   },
-  "last_run": "2026-12-02"
+  "last_run": "2026-12-03"
 }
