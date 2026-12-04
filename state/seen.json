@@ -1,12 +1,14 @@
 {
- "broken": {},
- "last_run": "2026-12-04T20:44:43Z",
+ "broken": {
+  "MetLife": "HTTP 404"
+ },
+ "last_run": "2026-12-04T21:45:12Z",
  "last_run_stats": {
-  "failed": 0,
-  "matching": 0,
-  "new": 0,
-  "postings": 29,
-  "sites": 1
+  "failed": 1,
+  "matching": 66,
+  "new": 1,
+  "postings": 24833,
+  "sites": 82
  },
  "recommended": {
   "amazon:10435673": "2026-08-31",
@@ -1480,6 +1482,7 @@
   "workday:mizuho:/job/New-York-NY-1271-AOA6th-Ave/XMLNAME-2028-M-A-Summer-Analyst---New-York_R7498",
   "workday:mizuho:/job/San-Francisco/XMLNAME-2028-Investment-Banking-Summer-Analyst---San-Francisco_R7499",
   "workday:mizuho:/job/San-Francisco/XMLNAME-2028-M-A-Summer-Analyst---San-Francisco_R7500",
+  "workday:mmc:/job/Boston---High-St/Marsh-People-and-Investments--Investment-Analyst-Internship--Boston--College-Program-2027_R_368735-1",
   "workday:mmc:/job/Chicago---155-Wacker/Health---Benefits-Financial-Summer-Intern---Central-Market---College-Program-2027_R_365270",
   "workday:mmc:/job/Edina---Minnesota/Catastrophe-Advisory-Summer-Intern---College-Program-2027_R_367575-1",
   "workday:mmc:/job/Houston---Dallas/Marsh-Risk-Early-Career-Program--Summer-Intern-2027--Risk-Consulting--Central-Market_R_371500-1",
@@ -9202,6 +9205,10 @@
   },
   "workday:mizuho:/job/San-Francisco/XMLNAME-2028-M-A-Summer-Analyst---San-Francisco_R7500": {
    "f": "2026-10-27",
+   "l": "2026-12-04"
+  },
+  "workday:mmc:/job/Boston---High-St/Marsh-People-and-Investments--Investment-Analyst-Internship--Boston--College-Program-2027_R_368735-1": {
+   "f": "2026-12-04",
    "l": "2026-12-04"
   },
   "workday:mmc:/job/Chicago---155-Wacker/Health---Benefits-Financial-Summer-Intern---Central-Market---College-Program-2027_R_365270": {
