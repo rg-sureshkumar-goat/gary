@@ -1,19 +1,14 @@
 {
  "broken": {
-  "Apera AI": "HTTP 404",
-  "Odin Dynamics, Inc": "HTTP 404",
-  "Postman": "HTTP 404",
-  "Realtor.com": "HTTP 404",
-  "Ryan": "HTTP 404",
-  "SHEIN": "HTTP 404"
+  "MetLife": "HTTP 404"
  },
- "last_run": "2026-12-06T17:49:23Z",
+ "last_run": "2026-12-06T18:24:22Z",
  "last_run_stats": {
-  "failed": 6,
-  "matching": 40,
-  "new": 0,
-  "postings": 24707,
-  "sites": 196
+  "failed": 1,
+  "matching": 67,
+  "new": 1,
+  "postings": 24717,
+  "sites": 82
  },
  "recommended": {
   "amazon:10435673": "2026-08-31",
@@ -892,6 +887,7 @@
   "workday:cisco:/job/San-Jose-California-US/Business-Analyst-I--Intern--United-States_2024552-1",
   "workday:citi:/job/Atlanta-Georgia-United-States/Banking---Corporate-Banking--Summer-Analyst--Atlanta---US--2027_26994662",
   "workday:citi:/job/Chicago-Illinois-United-States/Banking---Investment-Banking--Summer-Analyst--Chicago---US--2028_261012451",
+  "workday:citi:/job/Chicago-Illinois-United-States/Banking---Investment-Banking--Summer-Associate--Chicago--North-America---2027-_26998828",
   "workday:citi:/job/Getzville-New-York-United-States/Functions---Finance--Summer-Associate--Buffalo---USA--2027_261008038",
   "workday:citi:/job/Houston-Texas-United-States/Banking---Commercial-Banking--Summer-Analyst--Houston---US--2027_25926681",
   "workday:citi:/job/Houston-Texas-United-States/Banking---Corporate-Banking--Summer-Analyst--Houston---US--2027_25926650",
@@ -6844,6 +6840,10 @@
   },
   "workday:citi:/job/Chicago-Illinois-United-States/Banking---Investment-Banking--Summer-Analyst--Chicago---US--2028_261012451": {
    "f": "2026-12-03",
+   "l": "2026-12-06"
+  },
+  "workday:citi:/job/Chicago-Illinois-United-States/Banking---Investment-Banking--Summer-Associate--Chicago--North-America---2027-_26998828": {
+   "f": "2026-12-06",
    "l": "2026-12-06"
   },
   "workday:citi:/job/Getzville-New-York-United-States/Functions---Finance--Summer-Associate--Buffalo---USA--2027_261008038": {
