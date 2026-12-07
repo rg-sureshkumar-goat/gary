@@ -11051,7 +11051,7 @@
       "ats": "ashby"
     },
     "Found Energy": {
-      "last": "2026-11-06",
+      "last": "2026-12-07",
       "result": "none"
     },
     "Khan Academy": {
@@ -11065,7 +11065,7 @@
       "ats": "workday"
     },
     "StackAdapt": {
-      "last": "2026-11-06",
+      "last": "2026-12-07",
       "result": "none"
     },
     "Judi Health": {
@@ -12643,5 +12643,5 @@
       "ats": "ashby"
     }
   },
-  "last_run": "2026-12-06"
+  "last_run": "2026-12-07"
 }
