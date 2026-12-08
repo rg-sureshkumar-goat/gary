@@ -1,11 +1,11 @@
 {
  "broken": {},
- "last_run": "2026-12-08T19:05:00Z",
+ "last_run": "2026-12-08T19:46:37Z",
  "last_run_stats": {
   "failed": 0,
   "matching": 35,
-  "new": 2,
-  "postings": 16688,
+  "new": 0,
+  "postings": 16694,
   "sites": 212
  },
  "recommended": {
