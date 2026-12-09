@@ -1,14 +1,14 @@
 {
  "broken": {
-  "MetLife": "HTTP 404"
+  "Auctane": "HTTP 404"
  },
- "last_run": "2026-12-09T18:12:01Z",
+ "last_run": "2026-12-09T18:52:51Z",
  "last_run_stats": {
   "failed": 1,
-  "matching": 71,
-  "new": 0,
-  "postings": 24853,
-  "sites": 82
+  "matching": 28,
+  "new": 4,
+  "postings": 15019,
+  "sites": 185
  },
  "recommended": {
   "amazon:10435673": "2026-08-31",
@@ -1456,6 +1456,8 @@
   "workday:keybank:/job/Vandalia-OH/Summer-2027-Key-Investment-Services-Internship--Certified-Financial-Planner-Track----Dayton--OH_R-41220",
   "workday:kiongroup:/job/Grand-Rapids-MI-United-States/Rotational-Finance-Intern_JR-0096082",
   "workday:kiongroup:/job/Grand-Rapids-MI-United-States/Rotational-Finance-Intern_JR-0096082-2",
+  "workday:kiongroup:/job/Grand-Rapids-MI-United-States/Service-Intern_JR-0100227",
+  "workday:kiongroup:/job/Grand-Rapids-MI-United-States/Service-Intern_JR-0100227-1",
   "workday:koppers:/job/Peachtree-City-GA/Financial-Data-Analyst-Intern_REQ03221",
   "workday:koppers:/job/Pittsburgh-PA/Accounting-Intern_REQ03201",
   "workday:ksmcpa:/job/Remote---Indiana/Intern---Tax-Due-Diligence--Spring-2027-_R-100540",
@@ -1499,6 +1501,8 @@
   "workday:marmon:/job/Chicago-IL/Business-Analyst-Intern_JR0000047446-1",
   "workday:marmon:/job/Milford-NH/Finance-Intern_JR0000047409-1",
   "workday:marmon:/job/Saddle-Brook-NJ/Finance-Systems---Accounts-Payable-Automation-Intern_JR0000047372",
+  "workday:marvell:/job/Burlington-VT/Business-Analyst-Intern--BS---Summer-2027_2603783",
+  "workday:marvell:/job/Burlington-VT/Business-Analyst-Intern--BS---Summer-2027_2603783-1",
   "workday:marvell:/job/Santa-Clara-CA/Accounting-Intern--BS---Summer-2027_2604214",
   "workday:marvell:/job/Santa-Clara-CA/Accounting-Intern--BS---Summer-2027_2604214-1",
   "workday:massmutual:/job/Cincinnati-OH/Accounting-Intern--Spring-2027-_R21078",
@@ -4437,7 +4441,7 @@
   },
   "ashby:clera:98b46336-8ec9-44b6-95fb-32f6d12d44f8": {
    "f": "2026-12-06",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "ashby:clera:a8c434b5-0e1e-4864-9af2-5d3439f10c28": {
    "f": "2026-10-24",
@@ -4777,7 +4781,7 @@
   },
   "greenhouse:gofundme:8379980": {
    "f": "2026-11-23",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "greenhouse:groma:4743496005": {
    "f": "2026-10-13",
@@ -4925,7 +4929,7 @@
   },
   "greenhouse:perpay:4536787007": {
    "f": "2024-10-09",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "greenhouse:point72:8811167002": {
    "f": "2026-09-18",
@@ -5921,7 +5925,7 @@
   },
   "workday:aero:/job/Crystal-City-VA/XMLNAME-2027-Space-Policy-and-Strategy-Graduate-Intern_R017370": {
    "f": "2026-12-08",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:aes:/job/US-Dayton-OH/Investment-Planning-Intern---Summer-2027_R1064784": {
    "f": "2026-09-11",
@@ -6301,15 +6305,15 @@
   },
   "workday:aptiv:/job/Troy-MI---USA/Finance-Intern_J000704334": {
    "f": "2026-10-08",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:aptiv:/job/Troy-MI---USA/Finance-Intern_J000704404": {
    "f": "2026-10-30",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:aptiv:/job/USA-Boston-Software-Office-100-Northern---Eng/Finance-Intern_J000706242": {
    "f": "2026-10-30",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:argonne:/job/Lemont-IL-USA/Financial-Management-Program-Internship_411203": {
    "f": "2026-08-26",
@@ -7221,11 +7225,11 @@
   },
   "workday:cw:/job/Saint-Louis-Missouri-USA/EIC-Intern--Client-Accounting_R346632": {
    "f": "2026-12-08",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:cw:/job/Saint-Louis-Missouri-USA/Transformation-Intern-Summer_R344357": {
    "f": "2026-12-04",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:cw:/job/Tempe-Arizona-USA/EIC-Client-Accounting-Intern_R341208": {
    "f": "2026-10-28",
@@ -7529,7 +7533,7 @@
   },
   "workday:draper:/job/Cambridge-MA/FP-A-Intern--Summer-2027-_JR003204": {
    "f": "2026-12-05",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:draper:/job/Cambridge-MA/Space---Strategic-Navigation-Intern--Summer-2027-_JR003137": {
    "f": "2026-11-16",
@@ -7545,7 +7549,7 @@
   },
   "workday:ebi:/job/Simsbury-CT/Finance-Intern_REQ107740": {
    "f": "2026-10-08",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:echo:/job/Chicago-IL/Accounting-Intern_R4643-1": {
    "f": "2026-09-02",
@@ -7769,7 +7773,7 @@
   },
   "workday:fivebelow:/job/Philadelphia-PA-19106/Intern--Accounting---Financial-Reporting_JR103483": {
    "f": "2026-11-24",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:fivebelow:/job/Philadelphia-PA-19106/Intern--Accounting---Tax_JR94476": {
    "f": "2026-09-04",
@@ -8129,7 +8133,7 @@
   },
   "workday:globalfoundries:/job/USA---Texas---Austin/SEC-Reporting---Accounting-Intern--Summer-2027-_JR-2604483": {
    "f": "2026-10-01",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:globalfoundries:/job/USA---Texas---Austin/Strategic-Pricing---AI-Analytics-Intern--Summer-2027-_JR-2605139": {
    "f": "2026-10-11",
@@ -8137,7 +8141,7 @@
   },
   "workday:globalfoundries:/job/USA---Texas---Austin/Strategic-Transactions---Alliances-Intern--Summer-2027-_JR-2604237": {
    "f": "2026-10-08",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:globalfoundries:/job/USA---Texas---Austin/Technical-Accounting-Intern--Summer-2027-_JR-2604485": {
    "f": "2026-10-13",
@@ -8289,7 +8293,7 @@
   },
   "workday:hec:/job/Houston-TX/I-26075---Accounting-Part-Time-Intern_R005834-1": {
    "f": "2026-08-26",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:hec:/job/Houston-TX/I-26134---Accounting-Part-Time-Intern_R006419-1": {
    "f": "2026-09-01",
@@ -9087,6 +9091,14 @@
    "f": "2026-09-09",
    "l": "2026-10-05"
   },
+  "workday:kiongroup:/job/Grand-Rapids-MI-United-States/Service-Intern_JR-0100227": {
+   "f": "2026-12-09",
+   "l": "2026-12-09"
+  },
+  "workday:kiongroup:/job/Grand-Rapids-MI-United-States/Service-Intern_JR-0100227-1": {
+   "f": "2026-12-09",
+   "l": "2026-12-09"
+  },
   "workday:koppers:/job/Peachtree-City-GA/Financial-Data-Analyst-Intern_REQ03221": {
    "f": "2026-10-23",
    "l": "2026-12-08"
@@ -9259,13 +9271,21 @@
    "f": "2026-12-05",
    "l": "2026-12-08"
   },
+  "workday:marvell:/job/Burlington-VT/Business-Analyst-Intern--BS---Summer-2027_2603783": {
+   "f": "2026-12-08",
+   "l": "2026-12-09"
+  },
+  "workday:marvell:/job/Burlington-VT/Business-Analyst-Intern--BS---Summer-2027_2603783-1": {
+   "f": "2026-12-08",
+   "l": "2026-12-09"
+  },
   "workday:marvell:/job/Santa-Clara-CA/Accounting-Intern--BS---Summer-2027_2604214": {
    "f": "2026-10-09",
    "l": "2026-10-20"
   },
   "workday:marvell:/job/Santa-Clara-CA/Accounting-Intern--BS---Summer-2027_2604214-1": {
    "f": "2026-09-29",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:massmutual:/job/Cincinnati-OH/Accounting-Intern--Spring-2027-_R21078": {
    "f": "2026-08-26",
@@ -10041,11 +10061,11 @@
   },
   "workday:proofpoint:/job/Sunnyvale-CA/Accounting-Intern_R15108": {
    "f": "2026-12-08",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:proofpoint:/job/Sunnyvale-CA/Professional-Services-Operations-Business-Analyst-Intern_R15096-1": {
    "f": "2026-12-07",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:pru:/job/Newark-NJ-USA/Prudential--2027-Corporate--Finance-Internship-Program--FIP-_R-124881": {
    "f": "2026-09-01",
@@ -10757,7 +10777,7 @@
   },
   "workday:sbasite:/job/Boca-Raton-FL-Corporate-Office/Financial-Transformation---Intern_JR102757": {
    "f": "2026-11-20",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:sbdinc:/job/New-Britain-CT-United-States/Stanley-Black---Decker-Intern---Finance---Hybrid_REQ-1000051905": {
    "f": "2026-11-10",
@@ -10797,7 +10817,7 @@
   },
   "workday:shawinc:/job/Shaw-Plant-72-900-VD-Parrot-Parkway-Dalton-GA-30721-USA/Spring-2027-Accounting-Internship_R-158988-1": {
    "f": "2026-11-12",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:sierraspace:/job/Louisville-CO-Taylor---CO_CL1/XMLNAME-2027-Summer-Internship---Program-Finance_R26610": {
    "f": "2026-12-05",
@@ -10821,7 +10841,7 @@
   },
   "workday:simmonsbank:/job/Jonesboro-AR/Year-Round-Investment-Services-Intern_R115875": {
    "f": "2026-12-05",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:situsamc:/job/Atlanta-GA/Asset-Management-Intern--Atlanta_JR03084": {
    "f": "2026-08-18",
@@ -10837,7 +10857,7 @@
   },
   "workday:situsamc:/job/Houston-TX/Corporate-Accounting-Intern_JR03348": {
    "f": "2026-12-02",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:situsamc:/job/New-York-NY/Debt-Asset-Management-Intern--New-York_JR03079": {
    "f": "2026-08-18",
@@ -10853,7 +10873,7 @@
   },
   "workday:situsamc:/job/West-Des-Moines-IA/Intern--Appraisal---Consulting_JR03044": {
    "f": "2026-08-12",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:smucker:/job/Orrville-OH/Finance---Accounting-Intern--Spring-2027_114929": {
    "f": "2026-09-09",
@@ -11293,7 +11313,7 @@
   },
   "workday:transunion:/job/Chicago-Illinois/Accounting-Internship---Summer-2027_19043080": {
    "f": "2026-11-16",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:transunion:/job/White-Plains-New-York/Consulting-Analytics---Argus-Advisory-Internship---Summer-2026_19042605": {
    "f": "2026-09-25",
