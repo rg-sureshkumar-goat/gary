@@ -1,12 +1,15 @@
 {
- "broken": {},
- "last_run": "2026-12-08T23:30:44Z",
+ "broken": {
+  "JPMorgan Chase": "HTTP 302",
+  "MetLife": "HTTP 404"
+ },
+ "last_run": "2026-12-09T04:27:15Z",
  "last_run_stats": {
-  "failed": 0,
-  "matching": 0,
+  "failed": 2,
+  "matching": 69,
   "new": 0,
-  "postings": 30,
-  "sites": 1
+  "postings": 20800,
+  "sites": 82
  },
  "recommended": {
   "amazon:10435673": "2026-08-31",
@@ -275,7 +278,8 @@
   "GitHub personal access token|2026-11-23|overdue-2026-12-05",
   "GitHub personal access token|2026-11-23|overdue-2026-12-06",
   "GitHub personal access token|2026-11-23|overdue-2026-12-07",
-  "GitHub personal access token|2026-11-23|overdue-2026-12-08"
+  "GitHub personal access token|2026-11-23|overdue-2026-12-08",
+  "GitHub personal access token|2026-11-23|overdue-2026-12-09"
  ],
  "reported": [
   "amazon:10435673",
@@ -4460,7 +4464,7 @@
   },
   "ashby:ramp:b87e898f-8d8b-447d-b3d5-9073ccf7d109": {
    "f": "2026-11-13",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "ashby:riveron:1b0521bf-047a-4406-9e95-a117033c9c69": {
    "f": "2026-08-25",
@@ -4568,7 +4572,7 @@
   },
   "greenhouse:charlesriverassociates:8120300": {
    "f": "2026-08-28",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "greenhouse:charlesriverassociates:8120616": {
    "f": "2026-08-28",
@@ -4576,11 +4580,11 @@
   },
   "greenhouse:charlesriverassociates:8128811": {
    "f": "2026-08-28",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "greenhouse:charlesriverassociates:8160288": {
    "f": "2026-08-28",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "greenhouse:charlesriverassociates:8263475": {
    "f": "2026-10-08",
@@ -4604,11 +4608,11 @@
   },
   "greenhouse:coinbase:8173991": {
    "f": "2026-09-08",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "greenhouse:coinbase:8175366": {
    "f": "2026-09-08",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "greenhouse:coinbase:8175435": {
    "f": "2026-09-08",
@@ -4624,7 +4628,7 @@
   },
   "greenhouse:coinbase:8376084": {
    "f": "2026-11-10",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "greenhouse:drivewealth:8038087003": {
    "f": "2026-10-20",
@@ -4852,15 +4856,15 @@
   },
   "greenhouse:lincolninternational:8106841": {
    "f": "2026-08-25",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "greenhouse:lincolninternational:8348465": {
    "f": "2026-11-03",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "greenhouse:lincolninternational:8458114": {
    "f": "2026-12-07",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "greenhouse:lucidmotors:5185317007": {
    "f": "2026-08-25",
@@ -4924,11 +4928,11 @@
   },
   "greenhouse:point72:8811167002": {
    "f": "2026-09-18",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "greenhouse:point72:8876354002": {
    "f": "2026-10-19",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "greenhouse:relaypro:8093012": {
    "f": "2026-08-25",
@@ -4968,23 +4972,23 @@
   },
   "greenhouse:robinhood:8357464": {
    "f": "2026-11-13",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "greenhouse:robinhood:8417835": {
    "f": "2026-12-01",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "greenhouse:robinhood:8417892": {
    "f": "2026-12-01",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "greenhouse:robinhood:8421830": {
    "f": "2026-12-01",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "greenhouse:robinhood:8430220": {
    "f": "2026-12-01",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "greenhouse:rothesaygraduates:8760590002": {
    "f": "2026-08-28",
@@ -5104,39 +5108,39 @@
   },
   "greenhouse:williamblair:5279333007": {
    "f": "2026-11-30",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "greenhouse:williamblair:5279425007": {
    "f": "2026-11-30",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "greenhouse:williamblair:5279426007": {
    "f": "2026-11-30",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "greenhouse:williamblair:5279427007": {
    "f": "2026-11-30",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "greenhouse:williamblair:5279428007": {
    "f": "2026-11-30",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "greenhouse:williamblair:5280560007": {
    "f": "2026-11-30",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "greenhouse:williamblair:5280561007": {
    "f": "2026-11-30",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "greenhouse:williamblair:5280562007": {
    "f": "2026-11-30",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "greenhouse:williamblair:5280570007": {
    "f": "2026-11-30",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "greenhouse:xometry:5317293007": {
    "f": "2026-12-04",
@@ -5216,7 +5220,7 @@
   },
   "html:Deloitte (US):https://apply.deloitte.com/en_US/careers/JobDetail/Consultative-Offerings-Investment-Banking-Summer-Analyst-Corporate-Finance/364072": {
    "f": "2026-10-13",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "html:Deloitte (US):https://apply.deloitte.com/en_US/careers/JobDetail/Consultative-Offerings-Investment-Banking-Summer-Associate-Corporate-Finance/364093": {
    "f": "2026-09-14",
@@ -5232,11 +5236,11 @@
   },
   "html:Deloitte (US):https://apply.deloitte.com/en_US/careers/JobDetail/Internal-Services-Intern-Internal-Strategy-Summer-2027/376897": {
    "f": "2026-12-02",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "html:Deloitte (US):https://apply.deloitte.com/en_US/careers/JobDetail/Internal-Services-Summer-Associate-Internal-Strategy-Summer-2027/367722": {
    "f": "2026-09-21",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "html:Deloitte (US):https://apply.deloitte.com/en_US/careers/JobDetail/Tax-Tax-Intern-Accounting-Summer-2027/360517": {
    "f": "2026-08-25",
@@ -5852,7 +5856,7 @@
   },
   "workday:accenture:/job/Dallas-5205-N-OConnor-Las-Colinas-Corp/Client-Transaction-Services-Summer-Analyst---Dallas---NAELFY27_R00357966": {
    "f": "2026-11-12",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:accenture:/job/NY---New-York/Corporate-Development---Finance-Summer-Analyst---NAELFY27_R00369309": {
    "f": "2026-11-10",
@@ -5860,11 +5864,11 @@
   },
   "workday:accenture:/job/New-York-One-Manhattan-West-Corp/Client-Transaction-Services-Summer-Analyst---New-York---NAELFY27_R00371373": {
    "f": "2026-11-12",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:accenture:/job/San-Francisco-415-Mission-Street-Corp/Client-Transaction-Services-Summer-Analyst---San-Francisco---NAELFY27_R00371377": {
    "f": "2026-11-12",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:acxiomllc:/job/New-York/Intern---Financial-Analyst_JR014484": {
    "f": "2026-09-15",
@@ -5872,7 +5876,7 @@
   },
   "workday:adobe:/job/New-York/XMLNAME-2027-Intern---Digital-Strategy-Analyst_R171828": {
    "f": "2026-09-10",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:adobe:/job/New-York/XMLNAME-2027-Intern---Solutions-Consulting-Analyst_R171696": {
    "f": "2026-09-08",
@@ -5880,7 +5884,7 @@
   },
   "workday:adobe:/job/San-Jose/XMLNAME-2027-Intern---FP-A-Finance---Reporting_R173005": {
    "f": "2026-11-05",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:advanceauto:/job/Raleigh-NC/General-Accounting-Intern_R-0620215": {
    "f": "2026-11-21",
@@ -6124,7 +6128,7 @@
   },
   "workday:amgen:/job/United-States---Remote/Grad-Intern---R-D-Execution--Operations---Strategy--R-D-EOS---Summer-2027-_R-259859": {
    "f": "2026-10-27",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:amgen:/job/United-States---Remote/Grad-Intern---R-D-Execution--Strategy---Operations--Summer-2027-_R-259397": {
    "f": "2026-11-05",
@@ -6132,15 +6136,15 @@
   },
   "workday:amgen:/job/United-States---Remote/Grad-Intern---R-D-Strategy---Performance-Excellence--SPx---Summer-2027-_R-259863": {
    "f": "2026-10-27",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:amgen:/job/United-States---Remote/Graduate-Intern---R-D-Execution--Operations---Strategy--R-D-EOS---Summer-2027-_R-259574": {
    "f": "2026-10-30",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:amgen:/job/United-States---Remote/Graduate-Intern---R-D-Execution--Operations---Strategy--R-D-EOS--summer-2027-_R-260018": {
    "f": "2026-11-20",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:amgen:/job/United-States---Remote/Undergrad-Co-op---Finance-Accounting_R-258006": {
    "f": "2026-10-19",
@@ -6152,7 +6156,7 @@
   },
   "workday:amgen:/job/United-States---Remote/Undergrad-Intern---R-D-Execution--Operations---Strategy--Summer-2027-_R-259964": {
    "f": "2026-11-16",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:andersen:/job/Oak-Park-Heights-MN/Finance-Intern_R-8113": {
    "f": "2026-08-27",
@@ -6432,7 +6436,7 @@
   },
   "workday:baincapital:/job/Boston/XMLNAME-2028-Summer-Analyst--Path-into-Private-Equity_REQ_108451-1": {
    "f": "2026-11-20",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:bakerhughes:/job/US-TX-HOUSTON-575-N-DAIRY-ASHFORD-RD-ENERGY-CENTER-II-EC2/Finance-Intern--Summer-2027-Opportunities_R171713": {
    "f": "2026-11-04",
@@ -6776,7 +6780,7 @@
   },
   "workday:capitalone:/job/McLean-VA/Investment-Banking-Summer-Internship-Analyst---KippsDeSanto---Summer-2028_R1006809-1": {
    "f": "2026-12-07",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:capitalone:/job/McLean-VA/Strategy-Consulting-Intern---Summer-2027_R244315-1": {
    "f": "2026-08-25",
@@ -6784,11 +6788,11 @@
   },
   "workday:capitalone:/job/New-York-NY/Investment-Banking-Summer-Internship-Analyst---Capital-Markets--Derivatives---Summer-2028_R1006748-1": {
    "f": "2026-12-07",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:capitalone:/job/New-York-NY/Investment-Banking-Summer-Internship-Analyst---Capital-Markets--Financing---Summer-2028_R1006805-1": {
    "f": "2026-12-07",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:cartech:/job/Reading-PA/Corporate-Accounting-Intern_26970": {
    "f": "2026-11-02",
@@ -6912,7 +6916,7 @@
   },
   "workday:cigna:/job/Bloomfield-CT/Tax-Accounting-Intern---Bloomfield_26012483": {
    "f": "2026-10-20",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:cigna:/job/St-Louis-MO/Legal-Operations-Financial--Data---AI-Analytics-Intern_25016386": {
    "f": "2026-08-25",
@@ -6952,15 +6956,15 @@
   },
   "workday:citi:/job/Chicago-Illinois-United-States/Banking---Investment-Banking--Summer-Analyst--Chicago---US--2028_261012451": {
    "f": "2026-12-03",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:citi:/job/Chicago-Illinois-United-States/Banking---Investment-Banking--Summer-Associate--Chicago--North-America---2027-_26998828": {
    "f": "2026-12-06",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:citi:/job/Getzville-New-York-United-States/Functions---Finance--Summer-Associate--Buffalo---USA--2027_261008038": {
    "f": "2026-11-05",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:citi:/job/Houston-Texas-United-States/Banking---Commercial-Banking--Summer-Analyst--Houston---US--2027_25926681": {
    "f": "2026-08-25",
@@ -6972,11 +6976,11 @@
   },
   "workday:citi:/job/Houston-Texas-United-States/Banking---Investment-Banking--Summer-Analyst--Houston---US--2028_261012454": {
    "f": "2026-12-03",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:citi:/job/Houston-Texas-United-States/Banking---Investment-Banking--Summer-Associate--Houston-Energy--North-America---2027-_26998814": {
    "f": "2026-12-01",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:citi:/job/Los-Angeles-California-United-States/Banking---Commercial-Banking--Summer-Analyst--Los-Angeles---US--2027_26947566": {
    "f": "2026-09-02",
@@ -6984,19 +6988,19 @@
   },
   "workday:citi:/job/Los-Angeles-California-United-States/Banking---Investment-Banking--Summer-Analyst--Los-Angeles---US--2028_261012373": {
    "f": "2026-12-03",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:citi:/job/NC-CHARLOTTE-BALLANTYNE/Functions---Finance--Summer-Associate--Charlotte---USA--2027_261008040": {
    "f": "2026-11-05",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:citi:/job/New-York-New-York-United-States/Banking---Capital-Markets--Summer-Associate--New-York--North-America---2027-_26998797": {
    "f": "2026-12-01",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:citi:/job/New-York-New-York-United-States/Banking---Capital-Markets-LatAm--Summer-Analyst--New-York-City---US--2028_261012404": {
    "f": "2026-12-03",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:citi:/job/New-York-New-York-United-States/Banking---Corporate-Banking--Summer-Analyst--New-York-City---US--2027_261007501": {
    "f": "2026-11-04",
@@ -7008,23 +7012,23 @@
   },
   "workday:citi:/job/New-York-New-York-United-States/Banking---Investment-Banking---LatAm-Summer-Analyst--New-York-City---US--2028_261012453": {
    "f": "2026-12-03",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:citi:/job/New-York-New-York-United-States/Banking---Investment-Banking--Latin-America-Group-Summer-Associate--New-York--North-America---2027-_26998807": {
    "f": "2026-11-30",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:citi:/job/New-York-New-York-United-States/Banking---Investment-Banking--Summer-Analyst--New-York---US-2028_261013038": {
    "f": "2026-12-03",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:citi:/job/New-York-New-York-United-States/Banking---Investment-Banking--Summer-Associate--New-York--North-America---2027-_26998318": {
    "f": "2026-12-07",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:citi:/job/New-York-New-York-United-States/Functions---Finance--Summer-Associate--New-York---USA--2027_26997257": {
    "f": "2026-09-29",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:citi:/job/San-Francisco-California-United-States/Banking---Commercial-Banking--Summer-Analyst--San-Francisco---US--2027_25926683": {
    "f": "2026-09-02",
@@ -7036,19 +7040,19 @@
   },
   "workday:citi:/job/San-Francisco-California-United-States/Banking---Investment-Banking--Summer-Analyst--San-Francisco-Healthcare---US--2028_261012378": {
    "f": "2026-12-03",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:citi:/job/San-Francisco-California-United-States/Banking---Investment-Banking--Summer-Analyst--San-Francisco-Technology---US--2028_261012380": {
    "f": "2026-12-03",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:citi:/job/San-Francisco-California-United-States/Banking---Investment-Banking--Summer-Associate--San-Francisco-Technology--North-America---2027-_26998322": {
    "f": "2026-12-01",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:citi:/job/Tampa-Florida-United-States/Functions---Finance--Summer-Associate--Tampa---USA--2027_26997272": {
    "f": "2026-09-30",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:clarios:/job/United-States-Florida-Tampa/Finance-Intern---Tampa--FL--Summer-2027-_WD50756-1": {
    "f": "2026-10-23",
@@ -7088,7 +7092,7 @@
   },
   "workday:comcast:/job/PA---Philadelphia-3601-S-Broad-St/Spring-2027-Accounting-Intern_R449815": {
    "f": "2026-11-24",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:commercebank:/job/KS---Central-Kansas---Wichita---Wichita-Waterfront-67206/Intern---Commercial-Banking--Summer-2027-_38388": {
    "f": "2026-08-28",
@@ -8368,7 +8372,7 @@
   },
   "workday:hl:/job/Atlanta-GA-USA/XMLNAME-2027-Investment-Banking-Summer-Associate--Class-of-2028----Atlanta-Business-Services_R3725": {
    "f": "2026-11-02",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:hl:/job/Los-Angeles-CA-USA/Corporate-Development-Intern--Summer-2027-_R3354": {
    "f": "2026-08-25",
@@ -9432,7 +9436,7 @@
   },
   "workday:mmc:/job/Boston---High-St/Marsh-People-and-Investments--Investment-Analyst-Internship--Boston--College-Program-2027_R_368735-1": {
    "f": "2026-12-04",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:mmc:/job/Chicago---155-Wacker/Health---Benefits-Financial-Summer-Intern---Central-Market---College-Program-2027_R_365270": {
    "f": "2026-09-09",
@@ -9928,11 +9932,11 @@
   },
   "workday:pnc:/job/Harris-Williams---San-Francisco-CA233/XMLNAME-2028-M-A-Summer-Analyst---San-Francisco_R243265": {
    "f": "2026-12-02",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:pnc:/job/Harris-Williams-Boston---1-Int-MA043/XMLNAME-2028-M-A-Summer-Analyst---Boston_R243373": {
    "f": "2026-12-02",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:pnc:/job/IL---Chicago-60606/Corporate---Institutional-Banking-Undergraduate-Intern---Commercial---Corporate-Banking--West-_R230912-1": {
    "f": "2026-08-05",
@@ -10688,7 +10692,7 @@
   },
   "workday:salesforce:/job/California---San-Francisco/Summer-2027-Intern---Product-Solutions---Strategy--Financial-Services_JR369852-1": {
    "f": "2026-12-01",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:salesforce:/job/Illinois---Chicago/Summer-2027-Intern---Pro-Serve-Strategy---Change-Management_JR366222-2": {
    "f": "2026-10-28",
@@ -11012,7 +11016,7 @@
   },
   "workday:target:/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Financial-Analyst-Intern----Minneapolis--MN--Starting-Summer--2027-_R0000450574": {
    "f": "2026-08-25",
-   "l": "2026-12-08"
+   "l": "2026-12-09"
   },
   "workday:tcenergy:/job/Houston-Office-TC-Energy-Cente/Student-Intern--Accounting---Finance_JR-10743": {
    "f": "2026-09-01",
