@@ -12666,7 +12666,27 @@
       "last": "2026-12-08",
       "result": "added",
       "ats": "greenhouse"
+    },
+    "The American Housing Corporation": {
+      "last": "2026-12-09",
+      "result": "added",
+      "ats": "ashby"
+    },
+    "Absci": {
+      "last": "2026-12-09",
+      "result": "added",
+      "ats": "ashby"
+    },
+    "World Mechanics": {
+      "last": "2026-12-09",
+      "result": "added",
+      "ats": "ashby"
+    },
+    "Virginia Green": {
+      "last": "2026-12-09",
+      "result": "added",
+      "ats": "lever"
     }
   },
-  "last_run": "2026-12-08"
+  "last_run": "2026-12-09"
 }
