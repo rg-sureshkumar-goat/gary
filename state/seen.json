@@ -1,26 +1,12 @@
 {
- "broken": {
-  "Altera Corporation": "HTTP 429",
-  "Avnet": "HTTP 429",
-  "Becton Dickinson": "HTTP 429",
-  "CareSource": "HTTP 429",
-  "Cleveland Clinic": "HTTP 429",
-  "Ecolab": "HTTP 429",
-  "Endeavor Health": "HTTP 429",
-  "First American": "HTTP 429",
-  "Flowserve": "HTTP 429",
-  "Mizuho Securities USA": "HTTP 429",
-  "National Interstate Insurance": "HTTP 429",
-  "PTC": "HTTP 429",
-  "Protech Automotive Solutions": "HTTP 429"
- },
- "last_run": "2026-12-11T23:57:03Z",
+ "broken": {},
+ "last_run": "2026-12-12T05:48:51Z",
  "last_run_stats": {
-  "failed": 13,
-  "matching": 28,
-  "new": 1,
-  "postings": 14775,
-  "sites": 212
+  "failed": 0,
+  "matching": 0,
+  "new": 0,
+  "postings": 30,
+  "sites": 1
  },
  "recommended": {
   "amazon:10435673": "2026-08-31",
@@ -292,7 +278,8 @@
   "GitHub personal access token|2026-11-23|overdue-2026-12-08",
   "GitHub personal access token|2026-11-23|overdue-2026-12-09",
   "GitHub personal access token|2026-11-23|overdue-2026-12-10",
-  "GitHub personal access token|2026-11-23|overdue-2026-12-11"
+  "GitHub personal access token|2026-11-23|overdue-2026-12-11",
+  "GitHub personal access token|2026-11-23|overdue-2026-12-12"
  ],
  "reported": [
   "amazon:10435673",
