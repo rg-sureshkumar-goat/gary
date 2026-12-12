@@ -1,12 +1,51 @@
 {
- "broken": {},
- "last_run": "2026-12-12T05:48:51Z",
+ "broken": {
+  "AIG": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "Adobe": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "Allstate": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "Amgen": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "Apollo Global Management": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "Bain Capital": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "Baker Tilly": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "Bank of America": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "Boeing": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "Bristol Myers Squibb": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "Cigna": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "Citigroup": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "ConocoPhillips": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "Guggenheim Partners": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "Harris Williams": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "Houlihan Lokey": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "Huron Consulting": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "Intel": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "Marsh McLennan (Oliver Wyman, Mercer)": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "Mastercard": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "Merck": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "MetLife": "HTTP 404",
+  "Moelis & Company": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "NVIDIA": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "Nasdaq": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "Nationwide": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "Nike": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "PJT Partners": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "Pfizer": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "Prudential Financial": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "PwC (campus)": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "PwC (experienced)": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "Raymond James": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "S&P Global": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "T. Rowe Price": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "Target": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "Unilever": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "Visa": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
+ "last_run": "2026-12-12T08:00:38Z",
  "last_run_stats": {
-  "failed": 0,
-  "matching": 0,
+  "failed": 38,
+  "matching": 38,
   "new": 0,
-  "postings": 30,
-  "sites": 1
+  "postings": 14848,
+  "sites": 82
  },
  "recommended": {
   "amazon:10435673": "2026-08-31",
@@ -4506,7 +4545,7 @@
   },
   "ashby:ramp:b87e898f-8d8b-447d-b3d5-9073ccf7d109": {
    "f": "2026-11-13",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "ashby:riveron:1b0521bf-047a-4406-9e95-a117033c9c69": {
    "f": "2026-08-25",
@@ -4614,7 +4653,7 @@
   },
   "greenhouse:charlesriverassociates:8120300": {
    "f": "2026-08-28",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "greenhouse:charlesriverassociates:8120616": {
    "f": "2026-08-28",
@@ -4622,11 +4661,11 @@
   },
   "greenhouse:charlesriverassociates:8128811": {
    "f": "2026-08-28",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "greenhouse:charlesriverassociates:8160288": {
    "f": "2026-08-28",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "greenhouse:charlesriverassociates:8263475": {
    "f": "2026-10-08",
@@ -4650,11 +4689,11 @@
   },
   "greenhouse:coinbase:8173991": {
    "f": "2026-09-08",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "greenhouse:coinbase:8175366": {
    "f": "2026-09-08",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "greenhouse:coinbase:8175435": {
    "f": "2026-09-08",
@@ -4670,7 +4709,7 @@
   },
   "greenhouse:coinbase:8376084": {
    "f": "2026-11-10",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "greenhouse:drivewealth:8038087003": {
    "f": "2026-10-20",
@@ -4898,11 +4937,11 @@
   },
   "greenhouse:lincolninternational:8106841": {
    "f": "2026-08-25",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "greenhouse:lincolninternational:8348465": {
    "f": "2026-11-03",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "greenhouse:lincolninternational:8458114": {
    "f": "2026-12-07",
@@ -4982,11 +5021,11 @@
   },
   "greenhouse:point72:8811167002": {
    "f": "2026-09-18",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "greenhouse:point72:8876354002": {
    "f": "2026-10-19",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "greenhouse:relaypro:8093012": {
    "f": "2026-08-25",
@@ -5026,27 +5065,27 @@
   },
   "greenhouse:robinhood:8357464": {
    "f": "2026-11-13",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "greenhouse:robinhood:8417835": {
    "f": "2026-12-01",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "greenhouse:robinhood:8417892": {
    "f": "2026-12-01",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "greenhouse:robinhood:8421830": {
    "f": "2026-12-01",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "greenhouse:robinhood:8430220": {
    "f": "2026-12-01",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "greenhouse:robinhood:8475675": {
    "f": "2026-12-11",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "greenhouse:rothesaygraduates:8760590002": {
    "f": "2026-08-28",
@@ -5166,39 +5205,39 @@
   },
   "greenhouse:williamblair:5279333007": {
    "f": "2026-11-30",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "greenhouse:williamblair:5279425007": {
    "f": "2026-11-30",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "greenhouse:williamblair:5279426007": {
    "f": "2026-11-30",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "greenhouse:williamblair:5279427007": {
    "f": "2026-11-30",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "greenhouse:williamblair:5279428007": {
    "f": "2026-11-30",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "greenhouse:williamblair:5280560007": {
    "f": "2026-11-30",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "greenhouse:williamblair:5280561007": {
    "f": "2026-11-30",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "greenhouse:williamblair:5280562007": {
    "f": "2026-11-30",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "greenhouse:williamblair:5280570007": {
    "f": "2026-11-30",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "greenhouse:xometry:5317293007": {
    "f": "2026-12-04",
@@ -5278,7 +5317,7 @@
   },
   "html:Deloitte (US):https://apply.deloitte.com/en_US/careers/JobDetail/Consultative-Offerings-Investment-Banking-Summer-Analyst-Corporate-Finance/364072": {
    "f": "2026-10-13",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "html:Deloitte (US):https://apply.deloitte.com/en_US/careers/JobDetail/Consultative-Offerings-Investment-Banking-Summer-Associate-Corporate-Finance/364093": {
    "f": "2026-09-14",
@@ -5294,11 +5333,11 @@
   },
   "html:Deloitte (US):https://apply.deloitte.com/en_US/careers/JobDetail/Internal-Services-Intern-Internal-Strategy-Summer-2027/376897": {
    "f": "2026-12-02",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "html:Deloitte (US):https://apply.deloitte.com/en_US/careers/JobDetail/Internal-Services-Summer-Associate-Internal-Strategy-Summer-2027/367722": {
    "f": "2026-09-21",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "html:Deloitte (US):https://apply.deloitte.com/en_US/careers/JobDetail/Tax-Tax-Intern-Accounting-Summer-2027/360517": {
    "f": "2026-08-25",
@@ -5478,15 +5517,15 @@
   },
   "oracle:jpmc:210807923": {
    "f": "2026-11-16",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "oracle:jpmc:210811409": {
    "f": "2026-11-24",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "oracle:jpmc:210812061": {
    "f": "2026-12-03",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "oracle:jpmc:210812896": {
    "f": "2026-12-01",
@@ -5922,7 +5961,7 @@
   },
   "workday:accenture:/job/Dallas-5205-N-OConnor-Las-Colinas-Corp/Client-Transaction-Services-Summer-Analyst---Dallas---NAELFY27_R00357966": {
    "f": "2026-11-12",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "workday:accenture:/job/NY---New-York/Corporate-Development---Finance-Summer-Analyst---NAELFY27_R00369309": {
    "f": "2026-11-10",
@@ -5930,11 +5969,11 @@
   },
   "workday:accenture:/job/New-York-One-Manhattan-West-Corp/Client-Transaction-Services-Summer-Analyst---New-York---NAELFY27_R00371373": {
    "f": "2026-11-12",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "workday:accenture:/job/San-Francisco-415-Mission-Street-Corp/Client-Transaction-Services-Summer-Analyst---San-Francisco---NAELFY27_R00371377": {
    "f": "2026-11-12",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "workday:acxiomllc:/job/New-York/Intern---Financial-Analyst_JR014484": {
    "f": "2026-09-15",
@@ -6866,7 +6905,7 @@
   },
   "workday:capitalone:/job/McLean-VA/Investment-Banking-Summer-Internship-Analyst---KippsDeSanto---Summer-2028_R1006809-1": {
    "f": "2026-12-07",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "workday:capitalone:/job/McLean-VA/Strategy-Consulting-Intern---Summer-2027_R244315-1": {
    "f": "2026-08-25",
@@ -6874,7 +6913,7 @@
   },
   "workday:capitalone:/job/New-York-NY/Investment-Banking-Summer-Internship-Analyst---Capital-Markets--Derivatives---Summer-2028_R1006748-1": {
    "f": "2026-12-07",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "workday:capitalone:/job/New-York-NY/Investment-Banking-Summer-Internship-Analyst---Capital-Markets--Financing---Summer-2028_R1006805-1": {
    "f": "2026-12-07",
@@ -7178,7 +7217,7 @@
   },
   "workday:comcast:/job/PA---Philadelphia-3601-S-Broad-St/Spring-2027-Accounting-Intern_R449815": {
    "f": "2026-11-24",
-   "l": "2026-12-11"
+   "l": "2026-12-12"
   },
   "workday:commercebank:/job/KS---Central-Kansas---Wichita---Wichita-Waterfront-67206/Intern---Commercial-Banking--Summer-2027-_38388": {
    "f": "2026-08-28",
