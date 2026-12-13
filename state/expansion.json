@@ -12066,8 +12066,9 @@
       "ats": "ashby"
     },
     "San Francisco Data": {
-      "last": "2026-11-12",
-      "result": "none"
+      "last": "2026-12-13",
+      "result": "added",
+      "ats": "ashby"
     },
     "Parabola": {
       "last": "2026-11-12",
@@ -12751,5 +12752,5 @@
       "ats": "workday"
     }
   },
-  "last_run": "2026-12-12"
+  "last_run": "2026-12-13"
 }
