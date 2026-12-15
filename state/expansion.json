@@ -12750,7 +12750,37 @@
       "last": "2026-12-12",
       "result": "added",
       "ats": "workday"
+    },
+    "Aevius Labs": {
+      "last": "2026-12-15",
+      "result": "added",
+      "ats": "ashby"
+    },
+    "DMC Engineering": {
+      "last": "2026-12-15",
+      "result": "added",
+      "ats": "greenhouse"
+    },
+    "Farm Credit Bank of Texas": {
+      "last": "2026-12-15",
+      "result": "added",
+      "ats": "greenhouse"
+    },
+    "Invenergy": {
+      "last": "2026-12-15",
+      "result": "added",
+      "ats": "workday"
+    },
+    "OneDigital": {
+      "last": "2026-12-15",
+      "result": "added",
+      "ats": "workday"
+    },
+    "Ewing Marion Kauffman Foundation": {
+      "last": "2026-12-15",
+      "result": "added",
+      "ats": "workday"
     }
   },
-  "last_run": "2026-12-13"
+  "last_run": "2026-12-15"
 }
