@@ -12805,6 +12805,19 @@
       "last": "2026-12-16",
       "result": "added",
       "ats": "lever"
+    },
+    "Helsing": {
+      "last": "2026-12-16",
+      "result": "added",
+      "ats": "ashby"
+    },
+    "Philo Labs": {
+      "last": "2026-12-16",
+      "result": "none"
+    },
+    "Keyfactor": {
+      "last": "2026-12-16",
+      "result": "none"
     }
   },
   "last_run": "2026-12-16"

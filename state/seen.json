@@ -1,12 +1,16 @@
 {
- "broken": {},
- "last_run": "2026-12-16T15:20:49Z",
+ "broken": {
+  "Becton Dickinson": "HTTP 429",
+  "Protech Automotive Solutions": "HTTP 429",
+  "Sierra Space": "HTTP 429"
+ },
+ "last_run": "2026-12-16T17:36:10Z",
  "last_run_stats": {
-  "failed": 0,
-  "matching": 0,
+  "failed": 3,
+  "matching": 32,
   "new": 0,
-  "postings": 30,
-  "sites": 1
+  "postings": 16060,
+  "sites": 212
  },
  "recommended": {
   "amazon:10435673": "2026-08-31",
@@ -928,6 +932,7 @@
   "workday:capitalone:/job/New-York-NY/Investment-Banking-Summer-Internship-Analyst---Capital-Markets--Derivatives---Summer-2028_R1006748-1",
   "workday:capitalone:/job/New-York-NY/Investment-Banking-Summer-Internship-Analyst---Capital-Markets--Financing---Summer-2028_R1006805-1",
   "workday:carmax:/job/Corporate---Atlanta/CarMax-Auto-Finance--Technology-Intern_JR-191466",
+  "workday:cartech:/job/Latrobe-PA/Operations-Finance-Intern_27115",
   "workday:cartech:/job/Reading-PA/Corporate-Accounting-Intern_26970",
   "workday:cat:/job/Irving-Texas/XMLNAME-2027-Summer-Corporate-Intern---Finance_R0000380161",
   "workday:cat:/job/Nashville-Tennessee/XMLNAME-2027-Summer-Intern---Finance_R0000387781",
@@ -2087,6 +2092,8 @@
   "workday:tmobile:/job/Overland-Park-Kansas/Summer-2027-Finance-Internship_REQ384255",
   "workday:transperfect:/job/US-New-York-NY/Consulting-Intern_R2025-243247",
   "workday:transunion:/job/Chicago-Illinois/Accounting-Internship---Summer-2027_19043080",
+  "workday:transunion:/job/Chicago-Illinois/Financial-Planning---Analysis-Internship---Summer-2027_19043623",
+  "workday:transunion:/job/Chicago-Illinois/Global-Audit-and-Advisory--GAA--Internship---Summer-2027_19043639",
   "workday:transunion:/job/White-Plains-New-York/Consulting-Analytics---Argus-Advisory-Internship---Summer-2026_19042605",
   "workday:transunion:/job/White-Plains-New-York/Financial-Services---Argus-Advisory-Internship---Summer-2027_19042627",
   "workday:trinitylifesciences:/job/New-York-NY/Commercial-Strategy-Summer-Associate--NY-_JR100752",
@@ -3156,6 +3163,7 @@
   "Heidelberg Materials",
   "Helion Energy",
   "Heliux",
+  "Helsing",
   "Hendrick Motorsports",
   "Henry Schein",
   "Hermeus",
@@ -6984,6 +6992,10 @@
    "f": "2026-12-11",
    "l": "2026-12-12"
   },
+  "workday:cartech:/job/Latrobe-PA/Operations-Finance-Intern_27115": {
+   "f": "2026-12-16",
+   "l": "2026-12-16"
+  },
   "workday:cartech:/job/Reading-PA/Corporate-Accounting-Intern_26970": {
    "f": "2026-11-02",
    "l": "2026-12-14"
@@ -8554,7 +8566,7 @@
   },
   "workday:highmarkhealth:/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Strategic-Business-development-Undergraduate-Internship_J292319": {
    "f": "2026-12-08",
-   "l": "2026-12-15"
+   "l": "2026-12-16"
   },
   "workday:highmarkhealth:/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Strategic-Planning-Undergraduate-Intern_J287156": {
    "f": "2026-10-19",
@@ -8574,7 +8586,7 @@
   },
   "workday:highmarkhealth:/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Digital-Operations-Business-Analyst-enGen-Undergraduate-Intern_J289843": {
    "f": "2026-10-26",
-   "l": "2026-12-15"
+   "l": "2026-12-16"
   },
   "workday:highmarkhealth:/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-HMIG-Undergraduate-Financial-Analytics-Intern_J286836": {
    "f": "2026-10-06",
@@ -8582,7 +8594,7 @@
   },
   "workday:highmarkhealth:/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Health-Plan-FP-A-Graduate-Finance-Intern_J285909": {
    "f": "2026-10-06",
-   "l": "2026-12-15"
+   "l": "2026-12-16"
   },
   "workday:highmarkhealth:/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Health-Plan-Undergraduate-Finance-Intern_J285573": {
    "f": "2026-10-05",
@@ -10026,7 +10038,7 @@
   },
   "workday:oshkoshcorporation:/job/Appleton-Wisconsin-United-States/Strategic-Sourcing-Supply-Chain-Intern--Summer-2027-_R49756": {
    "f": "2026-08-31",
-   "l": "2026-09-17"
+   "l": "2026-12-16"
   },
   "workday:oshkoshcorporation:/job/Dodge-Center-Minnesota-United-States/Finance-Intern--Summer-2027-_R49793": {
    "f": "2026-08-31",
@@ -11002,7 +11014,7 @@
   },
   "workday:salesforce:/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2": {
    "f": "2026-09-10",
-   "l": "2026-11-13"
+   "l": "2026-12-16"
   },
   "workday:salesforce:/job/New-York---New-York/Summer-2027-Intern---Sales-Immersion--Financial-Services_JR368293-1": {
    "f": "2026-11-13",
@@ -11182,7 +11194,7 @@
   },
   "workday:sonyglobal:/job/NA--Nashville-17th-Ave-375/Intern--Accounting_JR-119926": {
    "f": "2026-11-19",
-   "l": "2026-12-15"
+   "l": "2026-12-16"
   },
   "workday:southstatebank:/job/Atlanta-Midtown/Summer-2027-Commercial-Banking-Intern-Atlanta--GA_R-05807": {
    "f": "2026-09-02",
@@ -11614,7 +11626,7 @@
   },
   "workday:tmobile:/job/Bellevue-Washington/Summer-2027-Finance-Internship_REQ385055": {
    "f": "2026-12-03",
-   "l": "2026-12-15"
+   "l": "2026-12-16"
   },
   "workday:tmobile:/job/Frisco-Texas/Summer-2027-Strategic-Sourcing-Internship_REQ380586": {
    "f": "2026-10-30",
@@ -11630,6 +11642,14 @@
   },
   "workday:transunion:/job/Chicago-Illinois/Accounting-Internship---Summer-2027_19043080": {
    "f": "2026-11-16",
+   "l": "2026-12-16"
+  },
+  "workday:transunion:/job/Chicago-Illinois/Financial-Planning---Analysis-Internship---Summer-2027_19043623": {
+   "f": "2026-12-16",
+   "l": "2026-12-16"
+  },
+  "workday:transunion:/job/Chicago-Illinois/Global-Audit-and-Advisory--GAA--Internship---Summer-2027_19043639": {
+   "f": "2026-12-16",
    "l": "2026-12-16"
   },
   "workday:transunion:/job/White-Plains-New-York/Consulting-Analytics---Argus-Advisory-Internship---Summer-2026_19042605": {
