@@ -12780,7 +12780,32 @@
       "last": "2026-12-15",
       "result": "added",
       "ats": "workday"
+    },
+    "Silna Health": {
+      "last": "2026-12-16",
+      "result": "added",
+      "ats": "ashby"
+    },
+    "Angi": {
+      "last": "2026-12-16",
+      "result": "added",
+      "ats": "ashby"
+    },
+    "Neptune Medical": {
+      "last": "2026-12-16",
+      "result": "added",
+      "ats": "greenhouse"
+    },
+    "TP-ICAP": {
+      "last": "2026-12-16",
+      "result": "added",
+      "ats": "workday"
+    },
+    "Empire State Realty Trust": {
+      "last": "2026-12-16",
+      "result": "added",
+      "ats": "lever"
     }
   },
-  "last_run": "2026-12-15"
+  "last_run": "2026-12-16"
 }
