@@ -12818,6 +12818,11 @@
     "Keyfactor": {
       "last": "2026-12-16",
       "result": "none"
+    },
+    "Exponential Security Labs": {
+      "last": "2026-12-17",
+      "result": "added",
+      "ats": "ashby"
     }
   },
   "last_run": "2026-12-17"
