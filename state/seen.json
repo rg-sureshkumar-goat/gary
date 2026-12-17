@@ -1,15 +1,18 @@
 {
  "broken": {
-  "JPMorgan Chase": "HTTP 302",
-  "MetLife": "HTTP 404"
+  "Becton Dickinson": "HTTP 429",
+  "Fannie Mae": "HTTP 429",
+  "Great American Insurance Company": "HTTP 429",
+  "Oligo Space": "HTTP 404",
+  "TruStage": "HTTP 429"
  },
- "last_run": "2026-12-17T21:00:04Z",
+ "last_run": "2026-12-17T22:31:04Z",
  "last_run_stats": {
-  "failed": 2,
-  "matching": 61,
-  "new": 1,
-  "postings": 20835,
-  "sites": 82
+  "failed": 5,
+  "matching": 30,
+  "new": 0,
+  "postings": 16140,
+  "sites": 212
  },
  "recommended": {
   "amazon:10435673": "2026-08-31",
@@ -1320,6 +1323,7 @@
   "workday:hcsc:/job/IL---Chicago/Early-Careers---Process-Consultant-Senior-Intern_R0059483",
   "workday:hec:/job/Houston-TX/I-26075---Accounting-Part-Time-Intern_R005834-1",
   "workday:hec:/job/Houston-TX/I-26134---Accounting-Part-Time-Intern_R006419-1",
+  "workday:hec:/job/Houston-TX/I-27007---Accounting-Part-Time-Intern_R006591-1",
   "workday:heidelbergmaterials:/job/Irving-TX/Accounting---Finance-Intern_JR10018182-1",
   "workday:heidelbergmaterials:/job/Irving-TX/Corporate-Controller-Intern_JR10018017",
   "workday:heidelbergmaterials:/job/Irving-TX/Finance-Intern_JR10018181",
@@ -1352,6 +1356,8 @@
   "workday:hntb:/job/Atlanta-GA/Finance-Intern---Summer-2027_R-31690-1",
   "workday:hntb:/job/Boston-MA/Project-Operations-and-Finance-Intern---Summer-2027_R-31584",
   "workday:hntb:/job/Boston-MA/Project-Operations-and-Finance-Intern---Summer-2027_R-31584-1",
+  "workday:hntb:/job/Boston-MA/Project-Operations-and-Finance-Intern---Summer-2027_R-32780",
+  "workday:hntb:/job/Boston-MA/Project-Operations-and-Finance-Intern---Summer-2027_R-32780-2",
   "workday:hntb:/job/Chicago-IL/New-Grad-Returning-Project-Finance-Associate-II---Summer-2027---For-Current-Former-HNTB-Interns-Only_R-32214",
   "workday:hntb:/job/Chicago-IL/New-Grad-Returning-Project-Finance-Associate-II---Summer-2027---For-Current-Former-HNTB-Interns-Only_R-32214-1",
   "workday:hntb:/job/Houston-TX-Fannin/Finance-Intern--Summer-2027-_R-31475",
@@ -1395,6 +1401,7 @@
   "workday:hyperiongrp:/job/New-York---WeWork---430-Park-Avenue/Summer-Broking-Internship-Program---General-Industry_R0020363",
   "workday:hyperiongrp:/job/New-York--1350-Avenue-Of-The-Americas/XMLNAME-2026-Investment-Banking-Analyst-Intern_R0011309",
   "workday:hyperiongrp:/job/Remote---Missouri/_R0020366",
+  "workday:hyperiongrp:/job/San-Diego--350-10th-Avenue/Accounting-Intern_R0020813-1",
   "workday:hyvee:/job/Corporate-Office-Westown-Pkwy-West-Des-Moines-IA/Marketing-Strategy-Intern---Summer-2027_R249892",
   "workday:icf:/job/Reston-VA/XMLNAME-2027-Summer-Intern--Accounting--Reston--VA-_R2603678",
   "workday:icf:/job/Reston-VA/XMLNAME-2027-Summer-Intern--Business-Transformation--Reston-_R2603346",
@@ -1496,6 +1503,8 @@
   "workday:jmfamily:/job/Florida---Jacksonville/Accounting-Intern_JR105217",
   "workday:jsx:/job/Dallas-Headquarters/Accounting-Intern_R-100736",
   "workday:jsx:/job/Dallas-Headquarters/Finance-Intern_R-100735",
+  "workday:kbi:/job/Greensboro-NC/Summer-Intern---DTC-Omnichannel-Strategy---Merchandising_R-20261216-0006",
+  "workday:kbi:/job/Greensboro-NC/Summer-Intern--Corporate-Financial-Reporting_R-20261216-0023",
   "workday:keybank:/job/Albany-OR/Summer-2027-Key-Investment-Services-Internship--Certified-Financial-Planner-Track----Albany--OR_R-41217",
   "workday:keybank:/job/Bellingham-WA/Summer-2027-Key-Investment-Services-Internship--Certified-Financial-Planner-Track----Bellingham--WA_R-41216",
   "workday:keybank:/job/Boise-ID/Summer-2027-Key-Investment-Services-Internship--Certified-Financial-Planner-Track----Boise--ID_R-41218",
@@ -2154,6 +2163,7 @@
   "workday:vrtx:/job/Boston-MA/Spring-2027-Co-op--Performance-Excellence-and-Business-Transformation_REQ-31100-1",
   "workday:vrtx:/job/Boston-MA/Spring-2027-Co-op-Business-Process-Excellence--HR-Transformation_REQ-31104-1",
   "workday:vrtx:/job/Boston-MA/Spring-Co-Op_REQ-31012-1",
+  "workday:vrtx:/job/Boston-MA/Summer-2027-Intern--Revenue-Accounting_REQ-31401-1",
   "workday:vrtx:/job/Boston-MA/Summer-2027-Intern--Strategy---Operations--Corporate-Communications_REQ-31402-1",
   "workday:vst:/job/Irving-Texas/Accounting-Summer-Intern-1_40016924",
   "workday:walmart:/job/USA-Purpose-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--Accounting-and-Finance-Development-Program--AFDP-_R-2621665",
@@ -3362,6 +3372,7 @@
   "Kognitos",
   "Kokosing",
   "Kong",
+  "Kontoor Brands",
   "Koppers",
   "Kpler",
   "Kraft Heinz",
@@ -8501,7 +8512,7 @@
   },
   "workday:haier:/job/USA-Louisville-KY/Finance-Internship--Summer-2027-_REQ-27345": {
    "f": "2026-11-20",
-   "l": "2026-12-07"
+   "l": "2026-12-17"
   },
   "workday:haier:/job/USA-Louisville-KY/Finance-Summer-Intern--Shared-Services-_REQ-26795": {
    "f": "2026-09-14",
@@ -8554,6 +8565,10 @@
   "workday:hec:/job/Houston-TX/I-26134---Accounting-Part-Time-Intern_R006419-1": {
    "f": "2026-09-01",
    "l": "2026-10-14"
+  },
+  "workday:hec:/job/Houston-TX/I-27007---Accounting-Part-Time-Intern_R006591-1": {
+   "f": "2026-12-17",
+   "l": "2026-12-17"
   },
   "workday:heidelbergmaterials:/job/Irving-TX/Accounting---Finance-Intern_JR10018182-1": {
    "f": "2026-08-25",
@@ -8681,6 +8696,14 @@
   },
   "workday:hntb:/job/Boston-MA/Project-Operations-and-Finance-Intern---Summer-2027_R-31584-1": {
    "f": "2026-09-14",
+   "l": "2026-12-17"
+  },
+  "workday:hntb:/job/Boston-MA/Project-Operations-and-Finance-Intern---Summer-2027_R-32780": {
+   "f": "2026-12-17",
+   "l": "2026-12-17"
+  },
+  "workday:hntb:/job/Boston-MA/Project-Operations-and-Finance-Intern---Summer-2027_R-32780-2": {
+   "f": "2026-12-17",
    "l": "2026-12-17"
   },
   "workday:hntb:/job/Chicago-IL/New-Grad-Returning-Project-Finance-Associate-II---Summer-2027---For-Current-Former-HNTB-Interns-Only_R-32214": {
@@ -8853,6 +8876,10 @@
   },
   "workday:hyperiongrp:/job/Remote---Missouri/_R0020366": {
    "f": "2026-11-19",
+   "l": "2026-12-17"
+  },
+  "workday:hyperiongrp:/job/San-Diego--350-10th-Avenue/Accounting-Intern_R0020813-1": {
+   "f": "2026-12-17",
    "l": "2026-12-17"
   },
   "workday:hyvee:/job/Corporate-Office-Westown-Pkwy-West-Des-Moines-IA/Marketing-Strategy-Intern---Summer-2027_R249892": {
@@ -9262,6 +9289,14 @@
   "workday:jsx:/job/Dallas-Headquarters/Finance-Intern_R-100735": {
    "f": "2026-11-02",
    "l": "2026-11-13"
+  },
+  "workday:kbi:/job/Greensboro-NC/Summer-Intern---DTC-Omnichannel-Strategy---Merchandising_R-20261216-0006": {
+   "f": "2026-12-17",
+   "l": "2026-12-17"
+  },
+  "workday:kbi:/job/Greensboro-NC/Summer-Intern--Corporate-Financial-Reporting_R-20261216-0023": {
+   "f": "2026-12-17",
+   "l": "2026-12-17"
   },
   "workday:keybank:/job/Albany-OR/Summer-2027-Key-Investment-Services-Internship--Certified-Financial-Planner-Track----Albany--OR_R-41217": {
    "f": "2026-08-04",
@@ -11898,6 +11933,10 @@
   "workday:vrtx:/job/Boston-MA/Spring-Co-Op_REQ-31012-1": {
    "f": "2026-09-29",
    "l": "2026-11-05"
+  },
+  "workday:vrtx:/job/Boston-MA/Summer-2027-Intern--Revenue-Accounting_REQ-31401-1": {
+   "f": "2026-12-17",
+   "l": "2026-12-17"
   },
   "workday:vrtx:/job/Boston-MA/Summer-2027-Intern--Strategy---Operations--Corporate-Communications_REQ-31402-1": {
    "f": "2026-12-04",
