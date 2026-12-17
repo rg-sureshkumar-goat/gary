@@ -1,18 +1,17 @@
 {
  "broken": {
-  "Becton Dickinson": "HTTP 429",
-  "Fannie Mae": "HTTP 429",
-  "Great American Insurance Company": "HTTP 429",
-  "Oligo Space": "HTTP 404",
-  "TruStage": "HTTP 429"
+  "Atrium Health": "HTTP 422",
+  "LiveRamp": "HTTP 403",
+  "Vise": "HTTP 404",
+  "Visier Solutions": "HTTP 404"
  },
- "last_run": "2026-12-17T22:31:04Z",
+ "last_run": "2026-12-17T23:03:24Z",
  "last_run_stats": {
-  "failed": 5,
-  "matching": 30,
+  "failed": 4,
+  "matching": 24,
   "new": 0,
-  "postings": 16140,
-  "sites": 212
+  "postings": 17169,
+  "sites": 205
  },
  "recommended": {
   "amazon:10435673": "2026-08-31",
