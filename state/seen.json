@@ -1,12 +1,14 @@
 {
- "broken": {},
- "last_run": "2026-12-18T14:58:47Z",
+ "broken": {
+  "Oligo Space": "HTTP 404"
+ },
+ "last_run": "2026-12-18T15:43:22Z",
  "last_run_stats": {
-  "failed": 0,
-  "matching": 0,
+  "failed": 1,
+  "matching": 32,
   "new": 0,
-  "postings": 29,
-  "sites": 1
+  "postings": 16528,
+  "sites": 212
  },
  "recommended": {
   "amazon:10435673": "2026-08-31",
@@ -7714,7 +7716,7 @@
   },
   "workday:dow:/job/Midland-MI-USA/XMLNAME-2026-2027-Campus-Internship---Treasury_R2069039": {
    "f": "2026-10-12",
-   "l": "2026-12-17"
+   "l": "2026-12-18"
   },
   "workday:dowjones:/job/Houston/Summer-2027-Internship-Program---Transformation---Sales-Excellence-Intern_Job_Req_56725": {
    "f": "2026-12-05",
@@ -10774,7 +10776,7 @@
   },
   "workday:rockwellautomation:/job/Colorado-United-States/Consulting-Analyst-Intern--LCS-_R26-5073-1": {
    "f": "2026-12-09",
-   "l": "2026-12-17"
+   "l": "2026-12-18"
   },
   "workday:rockwellautomation:/job/Columbus-Ohio-United-States/Consulting-Analyst-Intern--LCS-_R26-5073-1": {
    "f": "2026-09-24",
