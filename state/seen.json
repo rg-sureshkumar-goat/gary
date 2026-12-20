@@ -1,14 +1,28 @@
 {
  "broken": {
-  "MetLife": "HTTP 404"
+  "Applied Materials": "HTTP 429",
+  "Becton Dickinson": "HTTP 429",
+  "Cboe": "HTTP 429",
+  "Cleveland Clinic": "HTTP 429",
+  "Defense Unicorns": "HTTP 404",
+  "Dow Chemical Company": "HTTP 429",
+  "Ecolab": "HTTP 429",
+  "FOX": "HTTP 429",
+  "Faith Technologies": "HTTP 429",
+  "First American": "HTTP 429",
+  "Flowserve": "HTTP 429",
+  "Great American Insurance Company": "HTTP 429",
+  "Oligo Space": "HTTP 404",
+  "Rockwell Automation": "HTTP 429",
+  "Tencent": "HTTP 429"
  },
- "last_run": "2026-12-20T20:55:59Z",
+ "last_run": "2026-12-20T21:57:41Z",
  "last_run_stats": {
-  "failed": 1,
-  "matching": 61,
+  "failed": 15,
+  "matching": 30,
   "new": 0,
-  "postings": 24685,
-  "sites": 82
+  "postings": 14091,
+  "sites": 212
  },
  "recommended": {
   "amazon:10435673": "2026-08-31",
@@ -6406,7 +6420,7 @@
   },
   "workday:analogdevices:/job/US-MA-Wilmington/Corporate-Development-Intern--M-A-_R2610080": {
    "f": "2026-12-17",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "workday:analogdevices:/job/US-MA-Wilmington/Finance-and-Analytics-AI-Intern_R2610082": {
    "f": "2026-12-16",
