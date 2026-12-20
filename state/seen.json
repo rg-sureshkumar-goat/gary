@@ -1,14 +1,19 @@
 {
  "broken": {
-  "MetLife": "HTTP 404"
+  "Apera AI": "HTTP 404",
+  "Odin Dynamics, Inc": "HTTP 404",
+  "Postman": "HTTP 404",
+  "Realtor.com": "HTTP 404",
+  "Ryan": "HTTP 404",
+  "SHEIN": "HTTP 404"
  },
- "last_run": "2026-12-20T01:17:37Z",
+ "last_run": "2026-12-20T01:51:40Z",
  "last_run_stats": {
-  "failed": 1,
-  "matching": 61,
+  "failed": 6,
+  "matching": 33,
   "new": 0,
-  "postings": 24708,
-  "sites": 82
+  "postings": 24583,
+  "sites": 196
  },
  "recommended": {
   "amazon:10435673": "2026-08-31",
@@ -4693,15 +4698,15 @@
   },
   "greenhouse:arcesiumllc:5257251007": {
    "f": "2026-11-11",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "greenhouse:arcesiumllc:5262557007": {
    "f": "2026-10-13",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "greenhouse:arcesiumllc:5262605007": {
    "f": "2026-10-13",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "greenhouse:artefactnoram:8958073002": {
    "f": "2026-11-22",
@@ -5105,15 +5110,15 @@
   },
   "greenhouse:planetlabs:8458238": {
    "f": "2026-12-11",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "greenhouse:planetlabs:8458747": {
    "f": "2026-12-10",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "greenhouse:planetlabs:8460730": {
    "f": "2026-12-10",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "greenhouse:point72:8811167002": {
    "f": "2026-09-18",
@@ -5657,15 +5662,15 @@
   },
   "smartrecruiters:AECOM2:744000163765679": {
    "f": "2026-11-25",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "smartrecruiters:AECOM2:744000164833332": {
    "f": "2026-12-02",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "smartrecruiters:AECOM2:744000164834807": {
    "f": "2026-12-02",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "smartrecruiters:ApexCleanEnergy:744000167965886": {
    "f": "2026-12-18",
@@ -5773,7 +5778,7 @@
   },
   "smartrecruiters:Intuitive:744000168004679": {
    "f": "2026-12-19",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "smartrecruiters:JobsForHumanity:744000016293876": {
    "f": "2026-08-25",
@@ -5841,7 +5846,7 @@
   },
   "smartrecruiters:NorthwesternMutual:85751624": {
    "f": "2026-08-25",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "smartrecruiters:PilotCompany:744000147290959": {
    "f": "2026-09-03",
@@ -7081,7 +7086,7 @@
   },
   "workday:cartech:/job/Latrobe-PA/Operations-Finance-Intern_27115": {
    "f": "2026-12-16",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "workday:cartech:/job/Reading-PA/Corporate-Accounting-Intern_26970": {
    "f": "2026-11-02",
@@ -7137,7 +7142,7 @@
   },
   "workday:chartermfg:/job/Charter-Manufacturing-Company-Inc---Mequon-WI/Reporting---Analytics-Intern--Year-Round-_R08142": {
    "f": "2026-10-07",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "workday:chartermfg:/job/Charter-Steel---Saukville-WI/Accounting---Finance-Intern--Year-Round-_R08046": {
    "f": "2026-09-08",
@@ -7437,7 +7442,7 @@
   },
   "workday:copart:/job/Dallas-TX---Headquarters/Strategic-Analyst-Intern_JR104599-1": {
    "f": "2026-11-05",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "workday:corebridgefinancial:/job/TX-Houston/XMLNAME-2027-Corebridge-Financial-Summer-Internship-Program_JR2600898": {
    "f": "2026-09-15",
@@ -7445,7 +7450,7 @@
   },
   "workday:corebridgefinancial:/job/TX-Houston/XMLNAME-2027-Corebridge-Summer-Internship-Program---Actuary_JR2600796": {
    "f": "2026-08-25",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "workday:corteva:/job/Indianapolis-Indiana-United-States/Business-Analyst-Intern_248151W": {
    "f": "2026-09-03",
@@ -8753,19 +8758,19 @@
   },
   "workday:hntb:/job/Arlington-VA/Finance-Intern---Spring-2027_R-32571": {
    "f": "2026-11-24",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "workday:hntb:/job/Arlington-VA/Finance-Intern---Spring-2027_R-32571-1": {
    "f": "2026-11-24",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "workday:hntb:/job/Atlanta-GA/Finance-Intern---Summer-2027_R-31690": {
    "f": "2026-09-23",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "workday:hntb:/job/Atlanta-GA/Finance-Intern---Summer-2027_R-31690-1": {
    "f": "2026-09-23",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "workday:hntb:/job/Boston-MA/Project-Operations-and-Finance-Intern---Summer-2027_R-31584": {
    "f": "2026-09-14",
@@ -8777,19 +8782,19 @@
   },
   "workday:hntb:/job/Boston-MA/Project-Operations-and-Finance-Intern---Summer-2027_R-32780": {
    "f": "2026-12-17",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "workday:hntb:/job/Boston-MA/Project-Operations-and-Finance-Intern---Summer-2027_R-32780-2": {
    "f": "2026-12-17",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "workday:hntb:/job/Chicago-IL/New-Grad-Returning-Project-Finance-Associate-II---Summer-2027---For-Current-Former-HNTB-Interns-Only_R-32214": {
    "f": "2026-10-28",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "workday:hntb:/job/Chicago-IL/New-Grad-Returning-Project-Finance-Associate-II---Summer-2027---For-Current-Former-HNTB-Interns-Only_R-32214-1": {
    "f": "2026-10-28",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "workday:hntb:/job/Houston-TX-Fannin/Finance-Intern--Summer-2027-_R-31475": {
    "f": "2026-09-05",
@@ -8833,11 +8838,11 @@
   },
   "workday:hntb:/job/Tampa-FL/Strategic-Technology-Intern---Summer-2027_R-31411": {
    "f": "2026-09-01",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "workday:hntb:/job/Tampa-FL/Strategic-Technology-Intern---Summer-2027_R-31411-1": {
    "f": "2026-09-01",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "workday:homedepot:/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Finance---Accounting_Req191935": {
    "f": "2026-08-31",
@@ -9017,7 +9022,7 @@
   },
   "workday:inmar:/job/Headquarters-Winston-Salem-NC/Finance-Internships--Summer-2027_JY2627634": {
    "f": "2026-09-15",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "workday:inspirebrands:/job/Atlanta-Support-Center/Corporate-FP-A-Internship---Summer-2027_JR42137": {
    "f": "2026-11-10",
@@ -9485,7 +9490,7 @@
   },
   "workday:koppers:/job/Peachtree-City-GA/Financial-Data-Analyst-Intern_REQ03221": {
    "f": "2026-10-23",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "workday:koppers:/job/Pittsburgh-PA/Accounting-Intern_REQ03201": {
    "f": "2026-10-06",
@@ -10153,7 +10158,7 @@
   },
   "workday:novoco:/job/Cleveland-OH/Financial-Forecasting-Intern_JR100783": {
    "f": "2026-10-13",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "workday:ntrs:/job/Chicago-IL/Asset-Management-Intern---Enablement_R160753-2": {
    "f": "2026-09-01",
@@ -10545,7 +10550,7 @@
   },
   "workday:quickenloans:/job/Detroit-MI/Workplace-Strategy-Interior-Design-Intern---Summer-2027_R-084789": {
    "f": "2026-11-13",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "workday:rb:/job/Atlanta-GA/XMLNAME-2027-Summer-Internship-Program---Accounting-Intern_R-0000033877": {
    "f": "2026-11-02",
@@ -11149,11 +11154,11 @@
   },
   "workday:ryan:/job/Boston/Summer-2027-Intern--Abandoned-and-Unclaimed-Property-Consulting_R0020718-1": {
    "f": "2026-09-29",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "workday:ryan:/job/Houston/Summer-2025-Tax-Consulting-Intern---Houston--TX_R0015214": {
    "f": "2026-09-03",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "workday:ryan:/job/Houston/Summer-2025-Tax-Consulting-Intern---Houston--TX_R0015214-2": {
    "f": "2026-09-03",
@@ -11233,7 +11238,7 @@
   },
   "workday:sbdinc:/job/New-Britain-CT-United-States/Stanley-Black---Decker-Intern---Finance---Hybrid_REQ-1000051905": {
    "f": "2026-11-10",
-   "l": "2026-12-18"
+   "l": "2026-12-20"
   },
   "workday:scj:/job/USA---WI---Racine/Finance-Accounting-Intern---Summer-2027_32660": {
    "f": "2026-08-31",
@@ -12053,7 +12058,7 @@
   },
   "workday:vst:/job/Irving-Texas/Intern---Sustainability---Strategy_40017205": {
    "f": "2026-12-18",
-   "l": "2026-12-19"
+   "l": "2026-12-20"
   },
   "workday:walmart:/job/USA-Purpose-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--Accounting-and-Finance-Development-Program--AFDP-_R-2621665": {
    "f": "2026-09-25",
