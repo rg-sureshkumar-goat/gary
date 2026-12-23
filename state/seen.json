@@ -1,41 +1,12 @@
 {
- "broken": {
-  "ASML": "HTTP 429",
-  "Altera Corporation": "HTTP 429",
-  "Autostore": "HTTP 429",
-  "Baldwin Group": "HTTP 429",
-  "CMC Markets": "HTTP 429",
-  "Dallas College": "HTTP 429",
-  "Defense Unicorns": "HTTP 404",
-  "Endeavor Health": "HTTP 429",
-  "Ercot": "HTTP 429",
-  "FOX": "HTTP 429",
-  "Flowserve": "HTTP 429",
-  "Frazer-Nash Consultancy": "HTTP 429",
-  "GE Healthcare": "HTTP 429",
-  "IJM": "HTTP 429",
-  "Magna": "HTTP 429",
-  "Michelin": "HTTP 429",
-  "Oligo Space": "HTTP 404",
-  "Oshkosh": "HTTP 429",
-  "Palo Alto Networks": "HTTP 429",
-  "ROCKWOOL Group": "HTTP 429",
-  "Richemont": "HTTP 429",
-  "Sartorius": "HTTP 429",
-  "Sedgwick Claims Management Services": "HTTP 429",
-  "Signet Jewelers": "HTTP 429",
-  "TMX Group": "HTTP 429",
-  "The Travelers Companies": "HTTP 429",
-  "WWE": "HTTP 429",
-  "Xylem": "HTTP 429"
- },
- "last_run": "2026-12-22T23:36:08Z",
+ "broken": {},
+ "last_run": "2026-12-23T00:26:47Z",
  "last_run_stats": {
-  "failed": 28,
-  "matching": 27,
+  "failed": 0,
+  "matching": 0,
   "new": 0,
-  "postings": 12633,
-  "sites": 212
+  "postings": 29,
+  "sites": 1
  },
  "recommended": {
   "amazon:10435673": "2026-08-31",
@@ -342,7 +313,8 @@
   "GitHub personal access token|2026-11-23|overdue-2026-12-19",
   "GitHub personal access token|2026-11-23|overdue-2026-12-20",
   "GitHub personal access token|2026-11-23|overdue-2026-12-21",
-  "GitHub personal access token|2026-11-23|overdue-2026-12-22"
+  "GitHub personal access token|2026-11-23|overdue-2026-12-22",
+  "GitHub personal access token|2026-11-23|overdue-2026-12-23"
  ],
  "reported": [
   "amazon:10435673",
