@@ -12327,7 +12327,7 @@
       "ats": "ashby"
     },
     "Artefact": {
-      "last": "2026-11-23",
+      "last": "2026-12-24",
       "result": "none"
     },
     "Megger": {
@@ -12954,5 +12954,5 @@
       "ats": "workday"
     }
   },
-  "last_run": "2026-12-23"
+  "last_run": "2026-12-24"
 }
