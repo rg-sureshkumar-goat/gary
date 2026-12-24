@@ -1,25 +1,12 @@
 {
- "broken": {
-  "Applied Materials": "HTTP 429",
-  "Becton Dickinson": "HTTP 429",
-  "Defense Unicorns": "HTTP 404",
-  "FOX": "HTTP 429",
-  "Oligo Space": "HTTP 404",
-  "PTC": "HTTP 429",
-  "Protech Automotive Solutions": "HTTP 429",
-  "Rakuten International": "HTTP 429",
-  "Relativity": "HTTP 429",
-  "Signet Jewelers": "HTTP 429",
-  "TelevisaUnivision": "HTTP 429",
-  "Tencent": "HTTP 429"
- },
- "last_run": "2026-12-23T23:33:43Z",
+ "broken": {},
+ "last_run": "2026-12-24T00:16:03Z",
  "last_run_stats": {
-  "failed": 12,
-  "matching": 33,
-  "new": 1,
-  "postings": 15173,
-  "sites": 212
+  "failed": 0,
+  "matching": 0,
+  "new": 0,
+  "postings": 29,
+  "sites": 1
  },
  "recommended": {
   "amazon:10435673": "2026-08-31",
@@ -327,7 +314,8 @@
   "GitHub personal access token|2026-11-23|overdue-2026-12-20",
   "GitHub personal access token|2026-11-23|overdue-2026-12-21",
   "GitHub personal access token|2026-11-23|overdue-2026-12-22",
-  "GitHub personal access token|2026-11-23|overdue-2026-12-23"
+  "GitHub personal access token|2026-11-23|overdue-2026-12-23",
+  "GitHub personal access token|2026-11-23|overdue-2026-12-24"
  ],
  "reported": [
   "amazon:10435673",
@@ -4588,10 +4576,6 @@
    "f": "2026-06-18",
    "l": "2026-11-09"
   },
-  "amazon:10492198": {
-   "f": "2026-08-25",
-   "l": "2026-08-25"
-  },
   "ashby:1password:25a06bd3-2367-4cfc-8624-4c6d7c938459": {
    "f": "2026-10-12",
    "l": "2026-10-26"
@@ -6108,10 +6092,6 @@
    "f": "2026-08-25",
    "l": "2026-09-25"
   },
-  "smartrecruiters:abbvie:3743990014562976": {
-   "f": "2026-08-25",
-   "l": "2026-08-25"
-  },
   "smartrecruiters:rolandberger:744000149302309": {
    "f": "2026-09-14",
    "l": "2026-09-14"
@@ -6359,14 +6339,6 @@
   "workday:allstate:/job/USA---IL-Remote/XMLNAME-2027-Finance-Internship_R36961": {
    "f": "2026-12-09",
    "l": "2026-12-18"
-  },
-  "workday:amat:/job/AustinTX/Finance-Intern--MBA---Austin--TX-_R2624934": {
-   "f": "2026-08-25",
-   "l": "2026-08-25"
-  },
-  "workday:amat:/job/Santa-ClaraCA/Finance-Intern--MBA---Santa-Clara--CA-_R2624906": {
-   "f": "2026-08-25",
-   "l": "2026-08-25"
   },
   "workday:amat:/job/Santa-ClaraCA/Summer-2027-Data-Finance-Analyst-Intern--Bachelor-s--Santa-Clara--CA-_R2626652": {
    "f": "2026-10-28",
@@ -7291,10 +7263,6 @@
   "workday:cigna:/job/Bloomfield-CT/Cigna-Investment-Management-Internship_26010198": {
    "f": "2026-08-25",
    "l": "2026-09-24"
-  },
-  "workday:cigna:/job/Bloomfield-CT/MBA-Finance-Leadership-Development-Program-Intern_26009131": {
-   "f": "2026-08-25",
-   "l": "2026-08-25"
   },
   "workday:cigna:/job/Bloomfield-CT/Tax-Accounting-Intern---Bloomfield_26012483": {
    "f": "2026-10-20",
@@ -9827,10 +9795,6 @@
   "workday:medline:/job/Northfield-Illinois/Finance-Accounting-Intern---Summer-2027_R2616741": {
    "f": "2026-08-31",
    "l": "2026-11-02"
-  },
-  "workday:medline:/job/Northfield-Illinois/MBA-Intern--Finance---Summer-2027_R2615807": {
-   "f": "2026-08-25",
-   "l": "2026-08-25"
   },
   "workday:medtronic:/job/Minneapolis-Minnesota-United-States-of-America/Finance-Intern---Summer-2027_R73629-1": {
    "f": "2026-09-25",
