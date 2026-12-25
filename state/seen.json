@@ -1,20 +1,30 @@
 {
  "broken": {
-  "Apera AI": "HTTP 404",
-  "Golden Pet Brands": "HTTP 404",
-  "Odin Dynamics, Inc": "HTTP 404",
-  "Postman": "HTTP 404",
-  "Realtor.com": "HTTP 404",
-  "Ryan": "HTTP 404",
-  "SHEIN": "HTTP 404"
+  "Applied Materials": "HTTP 429",
+  "Avnet": "HTTP 429",
+  "Baldwin Group": "HTTP 429",
+  "Becton Dickinson": "HTTP 429",
+  "Bloom Energy": "HTTP 429",
+  "Defense Unicorns": "HTTP 404",
+  "Dow Chemical Company": "HTTP 429",
+  "Endeavor Health": "HTTP 429",
+  "Ercot": "HTTP 429",
+  "FOX": "HTTP 429",
+  "Flexera": "HTTP 429",
+  "Integrity": "HTTP 429",
+  "Mizuho Securities USA": "HTTP 429",
+  "Oligo Space": "HTTP 404",
+  "Relativity": "HTTP 429",
+  "Rockwell Automation": "HTTP 429",
+  "The New School": "HTTP 429"
  },
- "last_run": "2026-12-25T21:35:04Z",
+ "last_run": "2026-12-25T23:14:41Z",
  "last_run_stats": {
-  "failed": 7,
-  "matching": 35,
+  "failed": 17,
+  "matching": 25,
   "new": 0,
-  "postings": 24708,
-  "sites": 196
+  "postings": 14571,
+  "sites": 212
  },
  "recommended": {
   "amazon:10435673": "2026-08-31",
@@ -1034,6 +1044,9 @@
   "workday:clarios:/job/United-States-Florida-Tampa/Finance-Intern---Tampa--FL--Summer-2027-_WD50756-1",
   "workday:clarios:/job/United-States-North-Carolina-Kernersville/Finance-Intern---Winston-Salem--NC--Summer-2027-_WD50755",
   "workday:clarios:/job/United-States-Wisconsin-Milwaukee/Finance-Intern--Summer-2027-_WD50035",
+  "workday:claytonhomes:/job/Maryville-TN/Accounting---Financial-Reporting-Internship_JR136467",
+  "workday:claytonhomes:/job/Maryville-TN/Accounting---General-Ledger-Internship_JR136465",
+  "workday:claytonhomes:/job/Maryville-TN/Accounting---Treasury-Internship_JR136466",
   "workday:clr:/job/Oklahoma-City-OK/Accounting---Finance-Intern--Summer-2027-_R02590-1",
   "workday:cna:/job/Chicago-IL-USA/Finance---Accounting-Internship-Program--Summer-2027-_R-8048",
   "workday:cna:/job/Chicago-IL-USA/Technology-Internship-Program--AI-Strategy-_R-8127-1",
@@ -3780,6 +3793,7 @@
   "PETRONAS Canada",
   "PGIM",
   "PHI Air Medical",
+  "PHI Aviation",
   "PHINIA",
   "PIMCO",
   "PJT Partners",
@@ -4398,6 +4412,7 @@
   "Valmont",
   "Valon",
   "Valstad",
+  "Vanderbilt Mortgage and Finance",
   "Vanguard",
   "Vanta",
   "Vantage",
@@ -6458,7 +6473,7 @@
   },
   "workday:analogdevices:/job/US-MA-Wilmington/Corporate-Development-Intern--M-A-_R2610080": {
    "f": "2026-12-17",
-   "l": "2026-12-24"
+   "l": "2026-12-25"
   },
   "workday:analogdevices:/job/US-MA-Wilmington/Finance-and-Analytics-AI-Intern_R2610082": {
    "f": "2026-12-16",
@@ -6718,7 +6733,7 @@
   },
   "workday:bah:/job/Arlington-VA/University--Digital-Transformation-Analyst---Summer-Intern_R0252403": {
    "f": "2026-10-27",
-   "l": "2026-12-24"
+   "l": "2026-12-25"
   },
   "workday:bah:/job/Arlington-VA/University--Digital-Transformation-Analyst-Intern_R0251716": {
    "f": "2026-10-15",
@@ -6754,7 +6769,7 @@
   },
   "workday:bah:/job/San-Diego-CA/University---Defense-Strategy-Intern_R0254269": {
    "f": "2026-11-26",
-   "l": "2026-12-24"
+   "l": "2026-12-25"
   },
   "workday:baincapital:/job/Boston/XMLNAME-2028-Summer-Analyst--Path-into-Private-Equity_REQ_108451-1": {
    "f": "2026-11-20",
@@ -7407,6 +7422,18 @@
   "workday:clarios:/job/United-States-Wisconsin-Milwaukee/Finance-Intern--Summer-2027-_WD50035": {
    "f": "2026-09-29",
    "l": "2026-11-24"
+  },
+  "workday:claytonhomes:/job/Maryville-TN/Accounting---Financial-Reporting-Internship_JR136467": {
+   "f": "2026-12-04",
+   "l": "2026-12-25"
+  },
+  "workday:claytonhomes:/job/Maryville-TN/Accounting---General-Ledger-Internship_JR136465": {
+   "f": "2026-12-04",
+   "l": "2026-12-25"
+  },
+  "workday:claytonhomes:/job/Maryville-TN/Accounting---Treasury-Internship_JR136466": {
+   "f": "2026-12-04",
+   "l": "2026-12-25"
   },
   "workday:clr:/job/Oklahoma-City-OK/Accounting---Finance-Intern--Summer-2027-_R02590-1": {
    "f": "2026-08-26",
@@ -8478,7 +8505,7 @@
   },
   "workday:gi:/job/US--NY--New-York---322-Eighth-Avenue/Strategic-Communications---Engagement-Intern_6817": {
    "f": "2026-11-26",
-   "l": "2026-12-24"
+   "l": "2026-12-25"
   },
   "workday:gilead:/job/United-States---California---Foster-City/Intern---CFO---Corporate-Development--Transactions-Team-_R0054674": {
    "f": "2026-09-08",
@@ -9742,7 +9769,7 @@
   },
   "workday:marvell:/job/Burlington-VT/Business-Analyst-Intern--BS---Summer-2027_2603783": {
    "f": "2026-12-08",
-   "l": "2026-12-24"
+   "l": "2026-12-25"
   },
   "workday:marvell:/job/Burlington-VT/Business-Analyst-Intern--BS---Summer-2027_2603783-1": {
    "f": "2026-12-08",
@@ -9754,7 +9781,7 @@
   },
   "workday:marvell:/job/Santa-Clara-CA/Accounting-Intern--BS---Summer-2027_2604214-1": {
    "f": "2026-09-29",
-   "l": "2026-12-24"
+   "l": "2026-12-25"
   },
   "workday:massmutual:/job/Cincinnati-OH/Accounting-Intern--Spring-2027-_R21078": {
    "f": "2026-08-26",
@@ -11886,7 +11913,7 @@
   },
   "workday:tmobile:/job/Bellevue-Washington/Summer-2027-Finance-Internship_REQ385055": {
    "f": "2026-12-03",
-   "l": "2026-12-24"
+   "l": "2026-12-25"
   },
   "workday:tmobile:/job/Frisco-Texas/Summer-2027-Strategic-Sourcing-Internship_REQ380586": {
    "f": "2026-10-30",
