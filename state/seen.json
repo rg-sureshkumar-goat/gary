@@ -1,15 +1,17 @@
 {
  "broken": {
-  "JPMorgan Chase": "HTTP 302",
-  "MetLife": "HTTP 404"
+  "Atlas Energy Solutions": "HTTP 404",
+  "Greenheck Group": "HTTP 422",
+  "Nio": "HTTP 422",
+  "Secureframe": "HTTP 404"
  },
- "last_run": "2026-12-25T16:07:01Z",
+ "last_run": "2026-12-25T16:30:30Z",
  "last_run_stats": {
-  "failed": 2,
-  "matching": 57,
+  "failed": 4,
+  "matching": 36,
   "new": 0,
-  "postings": 20512,
-  "sites": 82
+  "postings": 27898,
+  "sites": 202
  },
  "recommended": {
   "amazon:10435673": "2026-08-31",
@@ -8809,11 +8811,11 @@
   },
   "workday:hitachi:/job/Holland-Michigan-United-States/Finance-Internship_R0153050": {
    "f": "2026-11-25",
-   "l": "2026-12-24"
+   "l": "2026-12-25"
   },
   "workday:hitachi:/job/Santa-Clara-California-United-States/Research-Science-Intern--Financial-Innovation-Lab_R0084929": {
    "f": "2026-08-26",
-   "l": "2026-12-24"
+   "l": "2026-12-25"
   },
   "workday:hl:/job/Atlanta-GA-USA/XMLNAME-2027-Investment-Banking-Summer-Associate--Class-of-2028----Atlanta-Business-Services_R3725": {
    "f": "2026-11-02",
