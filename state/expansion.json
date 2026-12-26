@@ -12390,11 +12390,11 @@
       "ats": "smartrecruiters"
     },
     "Reach Labs": {
-      "last": "2026-11-25",
+      "last": "2026-12-26",
       "result": "none"
     },
     "Davidson Kempner": {
-      "last": "2026-11-25",
+      "last": "2026-12-26",
       "result": "none"
     },
     "CodeRabbit": {
@@ -12996,7 +12996,99 @@
       "last": "2026-12-25",
       "result": "added",
       "ats": "workday"
+    },
+    "DwyerOmega": {
+      "last": "2026-12-26",
+      "result": "added",
+      "ats": "workday"
+    },
+    "MiTek": {
+      "last": "2026-12-26",
+      "result": "added",
+      "ats": "workday"
+    },
+    "Lanteris Space Systems": {
+      "last": "2026-12-26",
+      "result": "added",
+      "ats": "workday"
+    },
+    "E-gineering": {
+      "last": "2026-12-26",
+      "result": "none"
+    },
+    "Mazda Toyota Manufacturing USA": {
+      "last": "2026-12-26",
+      "result": "added",
+      "ats": "workday"
+    },
+    "CDPQ": {
+      "last": "2026-12-26",
+      "result": "added",
+      "ats": "workday"
+    },
+    "iManage": {
+      "last": "2026-12-26",
+      "result": "added",
+      "ats": "greenhouse"
+    },
+    "Endeavour": {
+      "last": "2026-12-26",
+      "result": "none"
+    },
+    "ENFOS": {
+      "last": "2026-12-26",
+      "result": "added",
+      "ats": "greenhouse"
+    },
+    "Lennar": {
+      "last": "2026-12-26",
+      "result": "added",
+      "ats": "workday"
+    },
+    "Panduit": {
+      "last": "2026-12-26",
+      "result": "added",
+      "ats": "workday"
+    },
+    "Novacore": {
+      "last": "2026-12-26",
+      "result": "added",
+      "ats": "workday"
+    },
+    "Take Two": {
+      "last": "2026-12-26",
+      "result": "none"
+    },
+    "Selective Insurance": {
+      "last": "2026-12-26",
+      "result": "added",
+      "ats": "workday"
+    },
+    "Sargent & Lundy": {
+      "last": "2026-12-26",
+      "result": "added",
+      "ats": "workday"
+    },
+    "Helm Operations": {
+      "last": "2026-12-26",
+      "result": "added",
+      "ats": "workday"
+    },
+    "Regeneron Pharmaceuticals": {
+      "last": "2026-12-26",
+      "result": "added",
+      "ats": "workday"
+    },
+    "Ruan": {
+      "last": "2026-12-26",
+      "result": "added",
+      "ats": "workday"
+    },
+    "Novonesis": {
+      "last": "2026-12-26",
+      "result": "added",
+      "ats": "workday"
     }
   },
-  "last_run": "2026-12-25"
+  "last_run": "2026-12-26"
 }
