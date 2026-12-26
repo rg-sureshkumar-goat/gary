@@ -1,15 +1,15 @@
 {
  "broken": {
-  "JPMorgan Chase": "HTTP 302",
-  "MetLife": "HTTP 404"
+  "Defense Unicorns": "HTTP 404",
+  "Oligo Space": "HTTP 404"
  },
- "last_run": "2026-12-26T19:13:40Z",
+ "last_run": "2026-12-26T19:41:15Z",
  "last_run_stats": {
   "failed": 2,
-  "matching": 57,
+  "matching": 33,
   "new": 0,
-  "postings": 20441,
-  "sites": 82
+  "postings": 16395,
+  "sites": 212
  },
  "recommended": {
   "amazon:10435673": "2026-08-31",
@@ -7169,7 +7169,7 @@
   },
   "workday:cboe:/job/Chicago-IL/Enterprise-Strategy---Corporate-Development-Intern_R-4805": {
    "f": "2026-11-04",
-   "l": "2026-12-25"
+   "l": "2026-12-26"
   },
   "workday:cboe:/job/Chicago-IL/Technical-Business-Analyst-Intern_R-4710": {
    "f": "2026-10-02",
@@ -7845,7 +7845,7 @@
   },
   "workday:dow:/job/Midland-MI-USA/XMLNAME-2026-2027-Campus-Internship---Treasury_R2069039": {
    "f": "2026-10-12",
-   "l": "2026-12-24"
+   "l": "2026-12-26"
   },
   "workday:dowjones:/job/Houston/Summer-2027-Internship-Program---Transformation---Sales-Excellence-Intern_Job_Req_56725": {
    "f": "2026-12-05",
@@ -8421,7 +8421,7 @@
   },
   "workday:gaig:/job/Cincinnati-OH-USA/IT-Asset-Management-Analyst-Intern---Summer-2027_R9906": {
    "f": "2026-12-03",
-   "l": "2026-12-25"
+   "l": "2026-12-26"
   },
   "workday:gaig:/job/Cincinnati-OH-USA/IT-Finance-Intern---Summer-2027_R9808": {
    "f": "2026-10-27",
@@ -10629,7 +10629,7 @@
   },
   "workday:ptc:/job/Boston-MA-USA/Strategic-Technology-Alliances-Intern--Summer-2027-_JR113179": {
    "f": "2026-12-11",
-   "l": "2026-12-25"
+   "l": "2026-12-26"
   },
   "workday:qtsdatacenters:/job/Ashburn-VA/Summer-2027-Internship--Development-Capital-Strategy_R2026-1888": {
    "f": "2026-10-17",
@@ -10989,7 +10989,7 @@
   },
   "workday:rockwellautomation:/job/Colorado-United-States/Consulting-Analyst-Intern--LCS-_R26-5073-1": {
    "f": "2026-12-09",
-   "l": "2026-12-24"
+   "l": "2026-12-26"
   },
   "workday:rockwellautomation:/job/Columbus-Ohio-United-States/Consulting-Analyst-Intern--LCS-_R26-5073-1": {
    "f": "2026-09-24",
