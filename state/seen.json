@@ -1,14 +1,15 @@
 {
  "broken": {
-  "MetLife": "HTTP 404"
+  "Defense Unicorns": "HTTP 404",
+  "Oligo Space": "HTTP 404"
  },
- "last_run": "2026-12-29T22:31:59Z",
+ "last_run": "2026-12-29T23:58:08Z",
  "last_run_stats": {
-  "failed": 1,
-  "matching": 58,
-  "new": 0,
-  "postings": 23926,
-  "sites": 82
+  "failed": 2,
+  "matching": 36,
+  "new": 1,
+  "postings": 16349,
+  "sites": 213
  },
  "recommended": {
   "amazon:10435673": "2026-08-31",
@@ -920,6 +921,8 @@
   "workday:blueorigin:/job/Greater-Seattle-Area/Summer-2027-Finance-Intern---Undergraduate_R71499",
   "workday:blueorigin:/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Financial-Analyst-I_R72228",
   "workday:bmo:/job/Chicago-IL-USA/Finance-Analyst--Summer-2027--Co-op-Internship----10-Weeks_R260032868",
+  "workday:bmo:/job/Chicago-IL-USA/Finance-Analyst--Summer-2027--Co-op-Internship----10-Weeks_R260032868-1",
+  "workday:bmo:/job/Chicago-IL-USA/Finance-Analyst--Summer-2027--Co-op-Internship----10-Weeks_R260032868-2",
   "workday:bmo:/job/Chicago-IL-USA/Global-Markets-Corporate-Banking-Summer-Analyst-2028---Chicago_R260033626",
   "workday:bmo:/job/Chicago-IL-USA/Illinois-Summer-2028-Internship---Investment-Banking_R260030094",
   "workday:bmo:/job/Chicago-IL-USA/Indiana--Chicago--Summer-2028-Internship---Investment-Banking_R260030101",
@@ -1054,6 +1057,7 @@
   "workday:claytonhomes:/job/Maryville-TN/Accounting---Financial-Reporting-Internship_JR136467",
   "workday:claytonhomes:/job/Maryville-TN/Accounting---General-Ledger-Internship_JR136465",
   "workday:claytonhomes:/job/Maryville-TN/Accounting---Treasury-Internship_JR136466",
+  "workday:claytonhomes:/job/Maryville-TN/Corporate-Accounting-Intern_JR136906",
   "workday:clr:/job/Oklahoma-City-OK/Accounting---Finance-Intern--Summer-2027-_R02590-1",
   "workday:cna:/job/Chicago-IL-USA/Finance---Accounting-Internship-Program--Summer-2027-_R-8048",
   "workday:cna:/job/Chicago-IL-USA/Technology-Internship-Program--AI-Strategy-_R-8127-1",
@@ -1927,6 +1931,7 @@
   "workday:roche:/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Cell-Culture---Bioprocess-Operations--Cell-Banking_202611-130730",
   "workday:roche:/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Finance-Summer-Associate_202610-126855",
   "workday:roche:/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Global-Pharma-Strategy-_202611-128885",
+  "workday:roche:/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Public-Affairs---Access--Contract-Strategy-Implementation_202612-131953-1",
   "workday:rockwellautomation:/job/Colorado-United-States/Consulting-Analyst-Intern--LCS-_R26-5073-1",
   "workday:rockwellautomation:/job/Columbus-Ohio-United-States/Consulting-Analyst-Intern--LCS-_R26-5073-1",
   "workday:rockwellautomation:/job/Milwaukee-Wisconsin-United-States/Intern--Market-Access-Strategy--LCS-_R26-5069-2",
@@ -2381,6 +2386,7 @@
   "Altera Corporation",
   "Alterra Labs",
   "Alteryx",
+  "Altis",
   "Amazon",
   "Ambarella",
   "Ambi Robotics",
@@ -4142,6 +4148,7 @@
   "Shake Shack",
   "Sharecare",
   "SharkNinja",
+  "Sharp Electronics",
   "Shaw Industries Group",
   "Shawbrook",
   "Shell",
@@ -6956,6 +6963,14 @@
    "f": "2026-11-30",
    "l": "2026-12-26"
   },
+  "workday:bmo:/job/Chicago-IL-USA/Finance-Analyst--Summer-2027--Co-op-Internship----10-Weeks_R260032868-1": {
+   "f": "2026-12-29",
+   "l": "2026-12-29"
+  },
+  "workday:bmo:/job/Chicago-IL-USA/Finance-Analyst--Summer-2027--Co-op-Internship----10-Weeks_R260032868-2": {
+   "f": "2026-12-29",
+   "l": "2026-12-29"
+  },
   "workday:bmo:/job/Chicago-IL-USA/Global-Markets-Corporate-Banking-Summer-Analyst-2028---Chicago_R260033626": {
    "f": "2026-12-08",
    "l": "2026-12-29"
@@ -7491,6 +7506,10 @@
   "workday:claytonhomes:/job/Maryville-TN/Accounting---Treasury-Internship_JR136466": {
    "f": "2026-12-04",
    "l": "2026-12-25"
+  },
+  "workday:claytonhomes:/job/Maryville-TN/Corporate-Accounting-Intern_JR136906": {
+   "f": "2026-12-29",
+   "l": "2026-12-29"
   },
   "workday:clr:/job/Oklahoma-City-OK/Accounting---Finance-Intern--Summer-2027-_R02590-1": {
    "f": "2026-08-26",
@@ -9258,11 +9277,11 @@
   },
   "workday:invesco:/job/Atlanta-Georgia/Early-Career-Intern---Strategy-and-Transformation_R-15374": {
    "f": "2026-09-03",
-   "l": "2026-09-21"
+   "l": "2026-12-29"
   },
   "workday:invesco:/job/Atlanta-Georgia/Early-Career-Intern---Strategy-and-Transformation_R-15374-1": {
    "f": "2026-09-03",
-   "l": "2026-09-21"
+   "l": "2026-12-29"
   },
   "workday:invesco:/job/Houston-Texas/Early-Career-Intern---Investment-Technology_R-15622": {
    "f": "2026-09-29",
@@ -10550,7 +10569,7 @@
   },
   "workday:pnc:/job/OH---Cincinnati-45202/Corporate---Institutional-Banking-Undergraduate-Intern---Commercial---Corporate-Banking_R243321": {
    "f": "2026-12-01",
-   "l": "2026-12-06"
+   "l": "2026-12-29"
   },
   "workday:pnc:/job/OH---Cleveland/Retail-Banking-Summer-Intern-Program---Financial-Wellness-Solutions_R243713-1": {
    "f": "2026-12-07",
@@ -10983,6 +11002,10 @@
   "workday:roche:/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Global-Pharma-Strategy-_202611-128885": {
    "f": "2026-11-18",
    "l": "2026-12-07"
+  },
+  "workday:roche:/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Public-Affairs---Access--Contract-Strategy-Implementation_202612-131953-1": {
+   "f": "2026-12-29",
+   "l": "2026-12-29"
   },
   "workday:rockwellautomation:/job/Colorado-United-States/Consulting-Analyst-Intern--LCS-_R26-5073-1": {
    "f": "2026-12-09",
