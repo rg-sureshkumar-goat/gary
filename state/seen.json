@@ -1,15 +1,12 @@
 {
- "broken": {
-  "Defense Unicorns": "HTTP 404",
-  "Oligo Space": "HTTP 404"
- },
- "last_run": "2026-12-30T14:44:41Z",
+ "broken": {},
+ "last_run": "2026-12-30T16:01:43Z",
  "last_run_stats": {
-  "failed": 2,
-  "matching": 36,
+  "failed": 0,
+  "matching": 0,
   "new": 0,
-  "postings": 16313,
-  "sites": 212
+  "postings": 29,
+  "sites": 1
  },
  "recommended": {
   "amazon:10435673": "2026-08-31",
