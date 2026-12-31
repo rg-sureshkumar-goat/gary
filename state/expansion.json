@@ -13155,6 +13155,11 @@
       "last": "2026-12-31",
       "result": "added",
       "ats": "greenhouse"
+    },
+    "Hypertherm Associates": {
+      "last": "2026-12-31",
+      "result": "added",
+      "ats": "workday"
     }
   },
   "last_run": "2026-12-31"
