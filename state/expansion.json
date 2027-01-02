@@ -9973,7 +9973,7 @@
       "ats": "workday"
     },
     "Thea Energy": {
-      "last": "2026-12-02",
+      "last": "2027-01-02",
       "result": "none"
     },
     "Pluralis Research": {
@@ -10973,7 +10973,7 @@
       "ats": "smartrecruiters"
     },
     "21Shares": {
-      "last": "2026-12-02",
+      "last": "2027-01-02",
       "result": "none"
     },
     "Capstone Investment Advisors": {
@@ -11861,7 +11861,7 @@
       "ats": "greenhouse"
     },
     "NextToken": {
-      "last": "2026-12-02",
+      "last": "2027-01-02",
       "result": "none"
     },
     "Teamworks": {
@@ -11875,11 +11875,11 @@
       "ats": "ashby"
     },
     "Morph Labs": {
-      "last": "2026-12-02",
+      "last": "2027-01-02",
       "result": "none"
     },
     "Pretium": {
-      "last": "2026-12-02",
+      "last": "2027-01-02",
       "result": "none"
     },
     "SESCO": {
@@ -12485,8 +12485,9 @@
       "ats": "ashby"
     },
     "Simpson Strong-Tie": {
-      "last": "2026-12-02",
-      "result": "none"
+      "last": "2027-01-02",
+      "result": "added",
+      "ats": "workday"
     },
     "Moloco": {
       "last": "2026-12-02",
@@ -12499,7 +12500,7 @@
       "ats": "greenhouse"
     },
     "SPLC": {
-      "last": "2026-12-02",
+      "last": "2027-01-02",
       "result": "none"
     },
     "Substrate Bio": {
@@ -12513,8 +12514,9 @@
       "ats": "greenhouse"
     },
     "Tokio Marine North America Services": {
-      "last": "2026-12-02",
-      "result": "none"
+      "last": "2027-01-02",
+      "result": "added",
+      "ats": "workday"
     },
     "Wayve": {
       "last": "2026-12-02",
@@ -12537,8 +12539,9 @@
       "ats": "workday"
     },
     "Bruce Power": {
-      "last": "2026-12-02",
-      "result": "none"
+      "last": "2027-01-02",
+      "result": "added",
+      "ats": "workday"
     },
     "Klick": {
       "last": "2026-12-02",
@@ -13162,5 +13165,5 @@
       "ats": "workday"
     }
   },
-  "last_run": "2026-12-31"
+  "last_run": "2027-01-02"
 }
